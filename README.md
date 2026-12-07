@@ -1,32 +1,30 @@
-# Каталог плагинов Atoll IDE
+# Atoll IDE plugin catalog
 
-Отсюда [Atoll IDE](https://github.com/atoll-ide) берёт плагины: языки, синхронизацию с сервером, ИИ-агентов и другие.
-Ставятся они из самой IDE: **⚙ Настройки → Плагины**. Ничего не скачивается молча: перед установкой IDE показывает,
-что и сколько будет загружено.
+This is where [Atoll IDE](https://github.com/atoll-ide/atoll) gets its plugins: languages, server sync, AI agents and more.
+They are installed from the IDE itself: **Settings → Plugins**. Nothing is downloaded silently: before installing, the IDE
+shows what will be downloaded and how much.
 
-## Что здесь лежит
+The source code of the plugins lives in the IDE repository: [atoll-ide/atoll](https://github.com/atoll-ide/atoll), folder `plugins/`.
 
-- `index.json` — список плагинов: название, описание, версия, совместимость (`apiVersion`), размер, ссылка на пакет и его SHA-256.
-- `index.json.sig` — подпись `index.json` ключом каталога (ECDSA P-256, SHA-256).
-- Пакеты `.zip` — в разделе [Releases](../../releases): один архив на плагин, `plugin.json` в корне.
+## What is here
 
-## Как IDE проверяет плагины
+- `index.json` — the list of plugins: name, description, version, compatibility (`apiVersion`), size, package link and its SHA-256.
+- `index.json.sig` — the signature of `index.json` made with the catalog key (ECDSA P-256, SHA-256).
+- `.zip` packages — in [Releases](../../releases): one archive per plugin, with `plugin.json` at its root.
 
-1. Подпись `index.json.sig`: открытый ключ каталога встроен в IDE, закрытый не хранится на GitHub.
-   Изменённый или неподписанный список IDE не примет, даже если он лежит в этом репозитории.
-2. SHA-256 каждого скачанного пакета сверяется с подписанным списком.
-3. Плагин, которому нужна более новая IDE (`apiVersion`), не ставится.
+## How the IDE checks plugins
 
-## Установить плагин вручную
+1. The `index.json.sig` signature: the catalog's public key is built into the IDE; the private key is not stored on GitHub.
+   The IDE rejects a changed or unsigned list, even if it is in this repository.
+2. The SHA-256 of every downloaded package is checked against the signed list.
+3. A plugin that needs a newer IDE (`apiVersion`) is not installed.
 
-Скачайте `.zip` из [Releases](../../releases) и выберите в IDE **Плагины → Установить из файла…**.
+## Installing a plugin by hand
 
-## Лицензии
+Download a `.zip` from [Releases](../../releases) and choose **Plugins → Install from file…** in the IDE.
 
-Плагины Atoll — MIT (см. `LICENSE`). Чужие файлы и библиотеки в пакетах идут со своими лицензиями
-(`THIRD-PARTY.md` и папка `licenses/` внутри архива). Языковые серверы в пакеты не входят: IDE ставит их
-отдельно, с согласия пользователя и с указанием лицензии.
+## Licenses
 
----
-
-*Plugin catalog of Atoll IDE: a signed `index.json` and the plugin packages in Releases. Install plugins from the IDE (Settings → Plugins).*
+Atoll plugins are MIT (see `LICENSE`). Third-party files and libraries in the packages come with their own licenses
+(`THIRD-PARTY.md` and the `licenses/` folder inside each archive). Language servers are not part of the packages: the IDE
+installs them separately, with the user's consent and with their license shown.
