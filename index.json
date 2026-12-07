@@ -1,0 +1,514 @@
+{
+  "format": 1,
+  "plugins": [
+    {
+      "id": "agents",
+      "name": "ИИ-агенты",
+      "description": "Панель «Агенты» справа: Codex по вашей подписке ChatGPT через Agent Client Protocol. Ответ — по мере генерации, команды агента с выводом, вопросы агента — кнопками. Адаптер и Node.js ставятся только с вашего согласия; ваш Codex из VS Code подхватывается сам. Claude Code по вашей подписке Claude — официальная программа во вкладке терминала (вход — её собственный).",
+      "version": "0.2.0",
+      "apiVersion": 3,
+      "kind": "feature",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/agents-0.2.0.zip",
+      "sha256": "8e328f4cb6690e2a7bbd5c3a9282f467e0d1b43865d6fb0ff28a8ca6091baebd",
+      "size": 110758
+    },
+    {
+      "id": "git",
+      "name": "Git",
+      "description": "Вкладка Git: изменения, индекс, коммит, diff, ветки, push/pull, история с графом. Имена веток в автодополнении терминала.",
+      "version": "1.0.0",
+      "apiVersion": 3,
+      "kind": "feature",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/git-1.0.0.zip",
+      "sha256": "eeacafbe1e3640577e0903596b3b274c8c149fddeb0915afcfb80ac1678dd1c1",
+      "size": 76342
+    },
+    {
+      "id": "markdown-preview",
+      "name": "Предпросмотр Markdown",
+      "description": "Предпросмотр файлов Markdown рядом с кодом или вместо него (Ctrl+Shift+V), прокрутка вместе с кодом, экспорт в HTML.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "kind": "feature",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/markdown-preview-1.0.0.zip",
+      "sha256": "99c6ea196f7627b93b9f59b8a1c696ec442f32e55cc322c87df109aa5d92efc3",
+      "size": 242140
+    },
+    {
+      "id": "sftp",
+      "name": "Синхронизация с сервером",
+      "description": "Вкладка «Сервер»: папка проекта ↔ сервер по SFTP или FTPS. Ходят только изменённые файлы, перед передачей — предпросмотр, удаления — с подтверждением. Пароли — в «Учётных данных Windows».",
+      "version": "1.0.0",
+      "apiVersion": 3,
+      "kind": "feature",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/sftp-1.0.0.zip",
+      "sha256": "98c6e4d8ad78508727d6ad5118ab9fbfefc14003a8c0eaab81d13ea96ca11687",
+      "size": 3185069
+    },
+    {
+      "id": "lang-cpp",
+      "name": "C/C++",
+      "description": "Подсказки при наведении, параметры, переход к определению, автодополнение и проверка ошибок — сервер clangd (Apache 2.0 с исключением LLVM; готовая сборка с GitHub, ставится в папку плагина по первому файлу C/C++, с вашего согласия; со свободным компилятором берётся его собственный clangd). Заголовки — у компилятора по умолчанию. Для проекта со сборкой нужен compile_commands.json (для CMake IDE включает его сама, clangd находит его и в папке build) или compile_flags.txt в корне. Сниппеты и правила набора. Подсветка встроенная базовая.",
+      "version": "1.4.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-cpp-1.4.0.zip",
+      "sha256": "ff901d5d0b4b1e06a72d952e2ae372d479e57b04550a9ec0c1859f512c49e8ba",
+      "size": 6273,
+      "extensions": [
+        ".c",
+        ".i",
+        ".cpp",
+        ".cppm",
+        ".cc",
+        ".ccm",
+        ".cxx",
+        ".cxxm",
+        ".c++",
+        ".hpp",
+        ".hh",
+        ".hxx",
+        ".h++",
+        ".h",
+        ".ii",
+        ".ino",
+        ".inl",
+        ".ipp",
+        ".ixx",
+        ".tpp",
+        ".txx"
+      ],
+      "tools": [
+        {
+          "id": "cmake",
+          "name": "CMake",
+          "sizes": {
+            "win-x64": 56581138,
+            "win-arm64": 54265031
+          }
+        },
+        {
+          "id": "ninja",
+          "name": "Ninja",
+          "sizes": {
+            "win-x64": 291570,
+            "win-arm64": 270354
+          }
+        },
+        {
+          "id": "llvm-mingw",
+          "name": "Свободный компилятор C/C++ (LLVM/Clang + MinGW)",
+          "sizes": {
+            "win-x64": 191082415,
+            "win-arm64": 186213427
+          }
+        }
+      ]
+    },
+    {
+      "id": "lang-csharp",
+      "name": "C#",
+      "description": "Подсказки при наведении, параметры, переход к определению, автодополнение и проверка ошибок — Roslyn, языковой сервер C# от Microsoft (MIT; .NET-инструмент, ставится в папку плагина по первому файлу .cs, с вашего согласия; нужен .NET SDK 10+). Проекты (.sln, .slnx, .csproj) находит сам. Телеметрия выключена. Сниппеты и правила набора. Подсветка — грамматики из VS Code.",
+      "version": "1.3.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-csharp-1.3.0.zip",
+      "sha256": "5d8e76624f2bd3cdd5742861bdce7ea47e2f81fa1cfb7d5f7d57a94213d2e1fa",
+      "size": 16106,
+      "extensions": [
+        ".cs",
+        ".csx"
+      ],
+      "tools": [
+        {
+          "id": "dotnet",
+          "name": ".NET SDK",
+          "sizes": {
+            "win-x64": 303618098,
+            "win-arm64": 303618098
+          }
+        }
+      ]
+    },
+    {
+      "id": "lang-css",
+      "name": "CSS, SCSS, Less",
+      "description": "Подсказки по свойствам и значениям (с поддержкой браузеров), проверка, автодополнение — CSS-сервер из VS Code (vscode-langservers-extracted, MIT; ставится в папку плагина по первому файлу). Сниппеты и правила набора для CSS, SCSS и Less. Подсветка — грамматики из VS Code.",
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-css-1.1.0.zip",
+      "sha256": "9dc78ef513c0483b82dec23f2733414472775f892ada9d99b90546f2175d3466",
+      "size": 45375,
+      "extensions": [
+        ".css",
+        ".scss",
+        ".less"
+      ]
+    },
+    {
+      "id": "lang-hlsl",
+      "name": "Шейдеры: HLSL, GLSL, WGSL",
+      "description": "Подсветка HLSL, GLSL и WGSL, проверка ошибок компилятором (HLSL — DirectX Shader Compiler, GLSL — glslang, WGSL — naga), автодополнение встроенных функций и типов, подсказки, параметры функций, переход к определению, структура, форматирование — сервер shader-language-server (MIT; готовая программа с GitHub, ставится в папку плагина по первому файлу шейдера, с вашего согласия). Правила набора.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-hlsl-1.0.0.zip",
+      "sha256": "8b698e14ab4aaeead1e5f7aa04ca9f6b43a70f9111455b1b5a3f63316417ecdb",
+      "size": 12574,
+      "extensions": [
+        ".hlsl",
+        ".hlsli",
+        ".fx",
+        ".fxh",
+        ".ush",
+        ".usf",
+        ".glsl",
+        ".vert",
+        ".frag",
+        ".comp",
+        ".geom",
+        ".tesc",
+        ".tese",
+        ".mesh",
+        ".task",
+        ".wgsl"
+      ]
+    },
+    {
+      "id": "lang-html",
+      "name": "HTML",
+      "description": "Подсказки по тегам и атрибутам, проверка, автодополнение (в т. ч. CSS и JS внутри страницы) — HTML-сервер из VS Code (vscode-langservers-extracted, MIT; ставится в папку плагина по первому файлу). Сниппеты и правила набора. Подсветка — грамматики из VS Code.",
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-html-1.1.0.zip",
+      "sha256": "f21245571ed6fc159d3575bb8955badd877d7be543f4639a2d6488771662166a",
+      "size": 17719,
+      "extensions": [
+        ".html",
+        ".htm",
+        ".xhtml"
+      ]
+    },
+    {
+      "id": "lang-json",
+      "name": "JSON",
+      "description": "Подсказки и проверка по схемам (package.json, tsconfig.json, composer.json, appsettings.json и другие со schemastore.org), автодополнение ключей и значений — JSON-сервер из VS Code (vscode-langservers-extracted, MIT; ставится в папку плагина по первому файлу). Правила набора. Подсветка встроенная базовая.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-json-1.0.0.zip",
+      "sha256": "6c1e865653684594b148db7e78aa082ea26964c41994afa26b9e087edf930826",
+      "size": 2573,
+      "extensions": [
+        ".json",
+        ".webmanifest",
+        ".har",
+        ".jsonld",
+        ".geojson",
+        ".code-snippets",
+        "composer.lock",
+        ".jsonc",
+        ".eslintrc",
+        ".babelrc",
+        ".swcrc",
+        "tsconfig.json",
+        "jsconfig.json",
+        ".eslintrc.json",
+        "babel.config.json",
+        ".babelrc.json",
+        "typedoc.json"
+      ]
+    },
+    {
+      "id": "lang-markdown",
+      "name": "Markdown",
+      "description": "Переход по ссылкам и заголовкам (F12), подсказки при наведении на ссылку, автодополнение ссылок на файлы и заголовки, проверка битых ссылок — сервер marksman (MIT; готовая программа с GitHub, ставится в папку плагина по первому файлу .md, с вашего согласия). Сниппеты и правила набора. Подсветка встроенная базовая.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-markdown-1.0.0.zip",
+      "sha256": "b7a16acbae44b52d93f2f15cdd5d3497535ac8b188450e8c773672ddedd71421",
+      "size": 3369,
+      "extensions": [
+        ".md",
+        ".mkd",
+        ".mdwn",
+        ".mdown",
+        ".markdown",
+        ".markdn",
+        ".mdtxt",
+        ".mdtext"
+      ]
+    },
+    {
+      "id": "lang-php",
+      "name": "PHP",
+      "description": "Подсказки при наведении, параметры, переход к определению, автодополнение и проверка ошибок — сервер Intelephense (ставится в папку плагина по первому файлу .php, с вашего согласия; бесплатная часть). Сниппеты и правила набора; вне <?php ?> действуют правила HTML. Подсветка — грамматики из VS Code. Если PHP или Composer на компьютере нет, их можно скачать в папку IDE («Настройки» → «Инструменты»): PHP 8.6 для Windows x64 и Composer 2.11, видны только терминалам и запуску в IDE.",
+      "version": "1.3.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-php-1.3.0.zip",
+      "sha256": "49969762ba1de9567b2227da73c80fe6d69efeb3e8067a99fca12c3eb52e8b47",
+      "size": 36127,
+      "extensions": [
+        ".php",
+        ".phtml"
+      ],
+      "tools": [
+        {
+          "id": "php",
+          "name": "PHP",
+          "sizes": {
+            "win-x64": 39660643
+          }
+        },
+        {
+          "id": "composer",
+          "name": "Composer",
+          "sizes": {
+            "win-x64": 3815650
+          }
+        }
+      ]
+    },
+    {
+      "id": "lang-powershell",
+      "name": "PowerShell",
+      "description": "Автодополнение команд, параметров и переменных, подсказки по справке, переход к определению и использования, проверка кода PSScriptAnalyzer, форматирование, структура скрипта — сервер PowerShell Editor Services от Microsoft (MIT; модуль PowerShell, ставится в папку плагина по первому файлу .ps1, с вашего согласия). Запускается в PowerShell 7, если он установлен, иначе в Windows PowerShell 5.1. Правила набора и сниппеты. Подсветка встроенная базовая.",
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-powershell-1.1.0.zip",
+      "sha256": "72955b2c96ad74b14279578c13b89e04c00676fbacaf168dd8d9ec099e68b65b",
+      "size": 4176,
+      "extensions": [
+        ".ps1",
+        ".psm1",
+        ".psd1",
+        ".pssc",
+        ".psrc"
+      ]
+    },
+    {
+      "id": "lang-python",
+      "name": "Python",
+      "description": "Подсказки при наведении, параметры, переход к определению, автодополнение и проверка ошибок — сервер basedpyright (MIT, на основе Pyright; ставится в папку плагина по первому файлу .py, с вашего согласия). Сниппеты и правила набора. Подсветка — грамматики из VS Code.",
+      "version": "1.3.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-python-1.3.0.zip",
+      "sha256": "0d71695a049170555d9304f3d0324261b9072ec28958bab32918aa9d3c23143f",
+      "size": 17423,
+      "extensions": [
+        ".py",
+        ".pyw",
+        ".pyi"
+      ],
+      "tools": [
+        {
+          "id": "python",
+          "name": "Python",
+          "sizes": {
+            "win-x64": 37272560,
+            "win-arm64": 37272560
+          }
+        }
+      ]
+    },
+    {
+      "id": "lang-typescript",
+      "name": "TypeScript и JavaScript",
+      "description": "Подсветка (грамматики из VS Code), правила набора (комментарии, JSDoc, пары скобок), сниппеты и языковой сервер typescript-language-server: автодополнение и проверка ошибок. Сервер ставится через npm по первому файлу, с вашего согласия.",
+      "version": "1.1.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-typescript-1.1.0.zip",
+      "sha256": "beb12007ef62db6bdd43b4a551a747080d55c501321422c427f6a6718b57b624",
+      "size": 84211,
+      "extensions": [
+        ".ts",
+        ".cts",
+        ".mts",
+        ".tsx",
+        ".js",
+        ".es6",
+        ".mjs",
+        ".cjs",
+        "jakefile",
+        ".jsx"
+      ]
+    },
+    {
+      "id": "lang-xml",
+      "name": "XML",
+      "description": "Проверка разметки и по схемам XSD/DTD (в том числе по ссылкам xsi:schemaLocation), автодополнение тегов и атрибутов по схеме, автозакрытие тегов, форматирование, структура, переименование парного тега — сервер LemMinX от Eclipse/Red Hat (EPL-2.0; готовая программа без Java, ставится в папку плагина по первому файлу .xml, с вашего согласия). Файлы проектов .csproj/.props, .xaml/.axaml, .svg, .xsl. Правила набора и сниппеты. Подсветка встроенная базовая.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-xml-1.0.0.zip",
+      "sha256": "d74247c5c137b1bd453317248fa2b7a2bab1998f4e70d9590b99789f40a98126",
+      "size": 4189,
+      "extensions": [
+        ".xml",
+        ".xsd",
+        ".dtd",
+        ".ent",
+        ".mod",
+        ".xaml",
+        ".axaml",
+        ".axml",
+        ".svg",
+        ".config",
+        ".manifest",
+        ".resx",
+        ".csproj",
+        ".csproj.user",
+        ".fsproj",
+        ".vbproj",
+        ".vcxproj",
+        ".vcxproj.filters",
+        ".proj",
+        ".props",
+        ".targets",
+        ".shproj",
+        ".nuspec",
+        ".pubxml",
+        ".slnx",
+        ".plist",
+        ".atom",
+        ".rss",
+        ".opml",
+        ".wsdl",
+        ".xlf",
+        ".xliff",
+        ".storyboard",
+        ".xib",
+        ".fxml",
+        ".iml",
+        ".launch",
+        ".wxs",
+        ".wxi",
+        ".wxl",
+        ".tmx",
+        ".rng",
+        ".rdf",
+        ".owl",
+        ".xul",
+        ".xsl",
+        ".xslt"
+      ]
+    },
+    {
+      "id": "lang-yaml",
+      "name": "YAML",
+      "description": "Подсказки и проверка по схемам (GitHub Actions, docker-compose, Kubernetes, OpenAPI и другие со schemastore.org — схема выбирается по имени файла), автодополнение ключей и значений, форматирование, структура — сервер yaml-language-server от Red Hat (MIT; npm, ставится в папку плагина по первому файлу .yaml, с вашего согласия). Правила набора. Подсветка встроенная базовая.",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "kind": "language",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v1/lang-yaml-1.0.0.zip",
+      "sha256": "c7c572d070c5fca91169d473797fa3e8f880c0b2f394da354bc432ffebf4a189",
+      "size": 2403,
+      "extensions": [
+        ".yaml",
+        ".yml",
+        ".eyaml",
+        ".eyml",
+        ".cff"
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "id": "web",
+      "name": "Веб",
+      "description": "Сайты и веб-приложения: HTML, CSS/SCSS, JavaScript и TypeScript, JSON.",
+      "plugins": [
+        "lang-html",
+        "lang-css",
+        "lang-typescript",
+        "lang-json"
+      ]
+    },
+    {
+      "id": "php",
+      "name": "PHP и WordPress",
+      "description": "PHP вместе с вебом и синхронизация с сервером по SFTP/FTPS — для сайтов на хостинге.",
+      "plugins": [
+        "lang-php",
+        "lang-html",
+        "lang-css",
+        "lang-typescript",
+        "lang-json",
+        "sftp"
+      ],
+      "tools": [
+        "php",
+        "composer"
+      ]
+    },
+    {
+      "id": "csharp",
+      "name": "C# и .NET",
+      "description": "C#, файлы проектов (XML) и JSON. Для сборки и подсказок нужен .NET SDK.",
+      "plugins": [
+        "lang-csharp",
+        "lang-xml",
+        "lang-json"
+      ],
+      "tools": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "cpp",
+      "name": "C и C++",
+      "description": "C/C++ с clangd, сборка свободным компилятором (LLVM/Clang + MinGW) или MSVC, проекты CMake.",
+      "plugins": [
+        "lang-cpp"
+      ],
+      "tools": [
+        "llvm-mingw",
+        "cmake",
+        "ninja"
+      ]
+    },
+    {
+      "id": "python",
+      "name": "Python",
+      "description": "Python с проверкой типов, YAML и JSON для настроек.",
+      "plugins": [
+        "lang-python",
+        "lang-yaml",
+        "lang-json"
+      ],
+      "tools": [
+        "python"
+      ]
+    },
+    {
+      "id": "unity",
+      "name": "Unity",
+      "description": "Скрипты C#, шейдеры, YAML сцен и JSON. Отдельный плагин Unity (отладка, запуск) появится позже.",
+      "plugins": [
+        "lang-csharp",
+        "lang-hlsl",
+        "lang-yaml",
+        "lang-json"
+      ],
+      "tools": [
+        "dotnet"
+      ]
+    },
+    {
+      "id": "unreal",
+      "name": "Unreal Engine",
+      "description": "C++ и шейдеры. Unreal собирается компилятором Microsoft (MSVC) — его можно поставить в «Настройки» → «Инструменты». Отдельный плагин Unreal появится позже.",
+      "plugins": [
+        "lang-cpp",
+        "lang-hlsl"
+      ]
+    }
+  ]
+}
