@@ -8,20 +8,20 @@
       "version": "0.3.0",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/agents-0.3.0.zip",
-      "sha256": "33b8cc7003ad139c2452e96f105b2efc6555066bc6e0d68dde9ac6bb027ef3c7",
-      "size": 112622
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/agents-0.3.0.zip",
+      "sha256": "ada46255d1fa2d34ab51410c7e266b01f16737a5d557ae0e229e5eb7b885847b",
+      "size": 112625
     },
     {
       "id": "git",
       "name": "Git",
       "description": "The Git tab: changes, staging, commit, diff, branches, push/pull, history with a graph. Branch names in terminal completion.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/git-1.1.0.zip",
-      "sha256": "95b863c3052ef3a669ea90a67397580582c936215dbc8fdb654e4c46e5928d37",
-      "size": 78001
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/git-1.2.0.zip",
+      "sha256": "3fcf954f1ef24df44fb6005d2407861fe53f33a2b9d6ffb48a046da0e3266cbf",
+      "size": 88820
     },
     {
       "id": "markdown-preview",
@@ -30,9 +30,9 @@
       "version": "1.1.0",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/markdown-preview-1.1.0.zip",
-      "sha256": "f9b2749ff0cc20f4b80e7b783c5b3cf82df49c80039c0429a4abe3133848fbd9",
-      "size": 242338
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/markdown-preview-1.1.0.zip",
+      "sha256": "3bb872896da17c66eec3bb14cf2a54c97138d61943482cd73265f261a38e47b2",
+      "size": 242336
     },
     {
       "id": "sftp",
@@ -41,9 +41,9 @@
       "version": "1.1.0",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/sftp-1.1.0.zip",
-      "sha256": "5f7528cc7afa8b597288abff35fd09b86f8ec99a1984e56e7cebf14bf27cc898",
-      "size": 3187061
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/sftp-1.1.0.zip",
+      "sha256": "4c1c7a845fea4a79616269fc95af614dd7d97fd30569520160036bbb962eaade",
+      "size": 3187065
     },
     {
       "id": "lang-cpp",
@@ -52,7 +52,7 @@
       "version": "1.5.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-cpp-1.5.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-cpp-1.5.0.zip",
       "sha256": "fd569f5254823f61c4cc5c43a613552b12b224374b4b447bb99111b2b7faccae",
       "size": 5915,
       "extensions": [
@@ -112,7 +112,7 @@
       "version": "1.4.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-csharp-1.4.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-csharp-1.4.0.zip",
       "sha256": "213ffa04c380d20a0cd0caae29ff3878d1a48a02e997d80a50b25a13f839545d",
       "size": 15857,
       "extensions": [
@@ -137,7 +137,7 @@
       "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-css-1.2.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-css-1.2.0.zip",
       "sha256": "1748b8ed6c72a564f30cdb76f4fe6da2d4560c31d23ef9203960c06fdb6a3708",
       "size": 45214,
       "extensions": [
@@ -153,7 +153,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-hlsl-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-hlsl-1.1.0.zip",
       "sha256": "79a08ac1e012e0693c8d399ef8fa481b7cba9d1936c63d619da9549c5e9b4a10",
       "size": 12353,
       "extensions": [
@@ -182,7 +182,7 @@
       "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-html-1.2.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-html-1.2.0.zip",
       "sha256": "2070da3275034fbfc57d87e37229680f5427d02e0651f0af0e47b90beef52569",
       "size": 17536,
       "extensions": [
@@ -198,7 +198,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-json-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-json-1.1.0.zip",
       "sha256": "d0da7e2abd8c578fbc5bb3edb7282636c45fc00c29fa3b41da9fb1beac4c9ad2",
       "size": 2452,
       "extensions": [
@@ -228,7 +228,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-markdown-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-markdown-1.1.0.zip",
       "sha256": "e3b07571412f528e518436725910c7f38181e736cb89b5d31efb8c8e877fbced",
       "size": 3252,
       "extensions": [
@@ -249,7 +249,7 @@
       "version": "1.4.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-php-1.4.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-php-1.4.0.zip",
       "sha256": "811d80c9d4a76da5b067514dba0b3a6f169c21b4383bdf75e9bc7b8667a956df",
       "size": 35725,
       "extensions": [
@@ -280,7 +280,7 @@
       "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-powershell-1.2.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-powershell-1.2.0.zip",
       "sha256": "ec2d05ce11507f3b5ef0837b68521406d1d7ce665bc2c7ca06f39bef0751e34c",
       "size": 3758,
       "extensions": [
@@ -298,7 +298,7 @@
       "version": "1.4.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-python-1.4.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-python-1.4.0.zip",
       "sha256": "8e08a4095faa3c557b96841d523ad6071afc8e047f7386cdf7e5c763fe88916a",
       "size": 17227,
       "extensions": [
@@ -324,7 +324,7 @@
       "version": "1.0.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-toml-1.0.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-toml-1.0.0.zip",
       "sha256": "6b3d87e2f9b7e2c7db0b91c926284ca545ff59582f89066c8d0635785eb21be0",
       "size": 3963,
       "extensions": [
@@ -342,7 +342,7 @@
       "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-typescript-1.2.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-typescript-1.2.0.zip",
       "sha256": "ef853838c1eff2a80fa382fc77b56aa15624c9fb3a45930b1cc21c1b99867ba5",
       "size": 83949,
       "extensions": [
@@ -365,7 +365,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-xml-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-xml-1.1.0.zip",
       "sha256": "680a57c755f84631f20e54412a3108a0c1e5b15f0385d6582dfada5694caa984",
       "size": 3820,
       "extensions": [
@@ -425,7 +425,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/lang-yaml-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/lang-yaml-1.1.0.zip",
       "sha256": "615b92f369d61ef02224351b7af01c9a7954838314e5664312098293c20ce403",
       "size": 2266,
       "extensions": [
@@ -440,12 +440,12 @@
       "id": "locale-ru",
       "name": "Russian Language Pack",
       "description": "The IDE and its built-in plugins in Russian. Choose the language in Settings → Appearance.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v3/locale-ru-1.1.0.zip",
-      "sha256": "4d4b7743e78b7454842e046afe56c52d22ffd4d491a319d7d05be5a7df6864aa",
-      "size": 43589
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v4/locale-ru-1.2.0.zip",
+      "sha256": "d63569db5aad82559656734545db67e1e14d0cc2ea35fd97d66c8981cfb02239",
+      "size": 44472
     }
   ],
   "bundles": [
