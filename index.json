@@ -8,9 +8,9 @@
       "version": "0.5.0",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/agents-0.5.0.zip",
-      "sha256": "dc90741aee138ab23eaba245cbb0dd262632cd5200def78a683e056773b23a2a",
-      "size": 145608
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/agents-0.5.0.zip",
+      "sha256": "8f2db3622be44d2f0c468ead15a92727ae790116c64c509a870cdbd0aeb50f3d",
+      "size": 145615
     },
     {
       "id": "git",
@@ -19,9 +19,9 @@
       "version": "1.3.0",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/git-1.3.0.zip",
-      "sha256": "abd1817726d4e140ad647ddfa5f88ecba1c272af75ac2e970666dcf815a8dcab",
-      "size": 99900
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/git-1.3.0.zip",
+      "sha256": "848f7809d8e8cfb0793b919fc22de5bbe702e6adbdf256a348c7a97d8b1bc816",
+      "size": 99903
     },
     {
       "id": "markdown-preview",
@@ -30,9 +30,9 @@
       "version": "1.1.0",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/markdown-preview-1.1.0.zip",
-      "sha256": "f1c331af69b31fc65b79a7484682c4dd834c8208f230bbebe295c81c0921648a",
-      "size": 242338
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/markdown-preview-1.1.0.zip",
+      "sha256": "282d48c78b517216217755b5ec7a3c511f95e3ebe06d4035f1aaf142819ecad7",
+      "size": 242337
     },
     {
       "id": "sftp",
@@ -41,9 +41,9 @@
       "version": "1.2.0",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/sftp-1.2.0.zip",
-      "sha256": "3add057a6da8aadc6a726855fdc35a861f2c41b1c40410be2fd85df9498c1802",
-      "size": 3187490
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/sftp-1.2.0.zip",
+      "sha256": "e7c063c59537c666e68fdd9b651f1e3e8cbbeb9fa413103160a6308eb4bb4a64",
+      "size": 3187488
     },
     {
       "id": "wordpress",
@@ -52,9 +52,9 @@
       "version": "1.0.0",
       "apiVersion": 6,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/wordpress-1.0.0.zip",
-      "sha256": "908cd434cdbd071d07915a68ab0971fa0af95b0bd6fb045b1d936595c5b49824",
-      "size": 40772,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/wordpress-1.0.0.zip",
+      "sha256": "300e83edc6696149fdd777d00f27a6ae1fd7077223981e1abc3b7d905dd490c3",
+      "size": 40775,
       "tools": [
         {
           "id": "phpcs-wordpress",
@@ -77,13 +77,13 @@
     {
       "id": "lang-cpp",
       "name": "C/C++",
-      "description": "Hover hints, parameters, go to definition, completion and error checking — the clangd server (Apache 2.0 with the LLVM exception; a ready build from GitHub, installed into the plugin folder on the first C/C++ file, with your consent; with the free compiler its own clangd is used). Headers come from the default compiler. A project with a build needs compile_commands.json (for CMake the IDE turns it on by itself, and clangd also finds it in the build folder) or compile_flags.txt at the root. Snippets and typing rules. Built-in basic highlighting.",
-      "version": "1.5.0",
+      "description": "Hover hints, parameters, go to definition, completion and error checking — the clangd server (Apache 2.0 with the LLVM exception; a ready build from GitHub, installed into the plugin folder on the first C/C++ file, with your consent; with the free compiler its own clangd is used). Headers come from the default compiler. A project with a build needs compile_commands.json (for CMake the IDE turns it on by itself, and clangd also finds it in the build folder) or compile_flags.txt at the root. Debugging — lldb-dap from the free compiler (nothing extra to download): F5 builds the current file with clang/clang++ -g and stops on breakpoints; a CMake or other project — a configuration of type “lldb-dap” in .ide/launch.json with the program’s path. Snippets and typing rules. Built-in basic highlighting.",
+      "version": "1.6.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-cpp-1.5.0.zip",
-      "sha256": "fd569f5254823f61c4cc5c43a613552b12b224374b4b447bb99111b2b7faccae",
-      "size": 5915,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-cpp-1.6.0.zip",
+      "sha256": "174a068809ac33543d9c177d7feb6670d8e4f454620fbaac09b93a523f2b52b3",
+      "size": 6250,
       "extensions": [
         ".c",
         ".i",
@@ -137,18 +137,25 @@
     {
       "id": "lang-csharp",
       "name": "C#",
-      "description": "Hover hints, parameters, go to definition, completion and error checking — Roslyn, Microsoft's C# language server (MIT; a .NET tool, installed into the plugin folder on the first .cs file, with your consent; needs .NET SDK 10+). Finds projects (.sln, .slnx, .csproj) by itself. Telemetry is off. Snippets and typing rules. Highlighting — grammars from VS Code.",
-      "version": "1.4.0",
+      "description": "Hover hints, parameters, go to definition, completion and error checking — Roslyn, Microsoft's C# language server (MIT; a .NET tool, installed into the plugin folder on the first .cs file, with your consent; needs .NET SDK 10+). Finds projects (.sln, .slnx, .csproj) by itself. Telemetry is off. Debugging — netcoredbg (Samsung, MIT; installed with your consent when you first press F5): builds the project with dotnet build first. Snippets and typing rules. Highlighting — grammars from VS Code.",
+      "version": "1.5.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-csharp-1.4.0.zip",
-      "sha256": "213ffa04c380d20a0cd0caae29ff3878d1a48a02e997d80a50b25a13f839545d",
-      "size": 15857,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-csharp-1.5.0.zip",
+      "sha256": "d516674669786afce8f0e919122686fa2b473055bef218f9d885d721ed1c884b",
+      "size": 16513,
       "extensions": [
         ".cs",
         ".csx"
       ],
       "tools": [
+        {
+          "id": "netcoredbg",
+          "name": "netcoredbg",
+          "sizes": {
+            "win-x64": 3524161
+          }
+        },
         {
           "id": "dotnet",
           "name": ".NET SDK",
@@ -166,7 +173,7 @@
       "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-css-1.2.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-css-1.2.0.zip",
       "sha256": "1748b8ed6c72a564f30cdb76f4fe6da2d4560c31d23ef9203960c06fdb6a3708",
       "size": 45214,
       "extensions": [
@@ -182,7 +189,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-hlsl-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-hlsl-1.1.0.zip",
       "sha256": "79a08ac1e012e0693c8d399ef8fa481b7cba9d1936c63d619da9549c5e9b4a10",
       "size": 12353,
       "extensions": [
@@ -211,7 +218,7 @@
       "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-html-1.2.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-html-1.2.0.zip",
       "sha256": "2070da3275034fbfc57d87e37229680f5427d02e0651f0af0e47b90beef52569",
       "size": 17536,
       "extensions": [
@@ -227,7 +234,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-json-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-json-1.1.0.zip",
       "sha256": "d0da7e2abd8c578fbc5bb3edb7282636c45fc00c29fa3b41da9fb1beac4c9ad2",
       "size": 2452,
       "extensions": [
@@ -257,7 +264,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-markdown-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-markdown-1.1.0.zip",
       "sha256": "e3b07571412f528e518436725910c7f38181e736cb89b5d31efb8c8e877fbced",
       "size": 3252,
       "extensions": [
@@ -274,18 +281,26 @@
     {
       "id": "lang-php",
       "name": "PHP",
-      "description": "Hover hints, parameters, go to definition, completion and error checking — the Intelephense server (installed into the plugin folder on the first .php file, with your consent; the free part). Snippets and typing rules; outside <?php ?> the HTML rules apply. Highlighting — grammars from VS Code. If PHP or Composer is not on the computer, they can be downloaded into the IDE's folder (Settings → Tools): PHP 8.6 for Windows x64 and Composer 2.11, visible only to terminals and runs in the IDE.",
-      "version": "1.5.0",
+      "description": "Hover hints, parameters, go to definition, completion and error checking — the Intelephense server (installed into the plugin folder on the first .php file, with your consent; the free part). Snippets and typing rules; outside <?php ?> the HTML rules apply. Highlighting — grammars from VS Code. If PHP or Composer is not on the computer, they can be downloaded into the IDE's folder (Settings → Tools): PHP 8.6 for Windows x64 and Composer 2.11, visible only to terminals and runs in the IDE. Debugging — php-debug, the Xdebug adapter of VS Code (MIT, installed with your consent when you first press F5; runs on the IDE's Node.js); PHP itself needs the Xdebug extension: a script is debugged with a PHP that has it (set \"runtimeExecutable\" in .ide/launch.json), a site — with “PHP: Listen for Xdebug”.",
+      "version": "1.6.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-php-1.5.0.zip",
-      "sha256": "59bc0bfee390c81868bf9bce22788acfca4bfeca25823f7ce9aa2498840867ed",
-      "size": 36049,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-php-1.6.0.zip",
+      "sha256": "6915938c45789662fb789f7acb0074604bebc8319f65e363b35ba7f71d6a2972",
+      "size": 36992,
       "extensions": [
         ".php",
         ".phtml"
       ],
       "tools": [
+        {
+          "id": "php-debug",
+          "name": "php-debug",
+          "sizes": {
+            "win-x64": 1797181,
+            "win-arm64": 1797181
+          }
+        },
         {
           "id": "php",
           "name": "PHP",
@@ -305,13 +320,13 @@
     {
       "id": "lang-powershell",
       "name": "PowerShell",
-      "description": "Completion of commands, parameters and variables, hints from the help, go to definition and references, code checks by PSScriptAnalyzer, formatting, script outline — Microsoft's PowerShell Editor Services server (MIT; a PowerShell module, installed into the plugin folder on the first .ps1 file, with your consent). Runs in PowerShell 7 if it is installed, otherwise in Windows PowerShell 5.1. Typing rules and snippets. Built-in basic highlighting.",
-      "version": "1.2.0",
+      "description": "Completion of commands, parameters and variables, hints from the help, go to definition and references, code checks by PSScriptAnalyzer, formatting, script outline — Microsoft's PowerShell Editor Services server (MIT; a PowerShell module, installed into the plugin folder on the first .ps1 file, with your consent). Debugging (F5) with the same PowerShell Editor Services: breakpoints, variables, stepping; nothing more is downloaded. Runs in PowerShell 7 if it is installed, otherwise in Windows PowerShell 5.1. Typing rules and snippets. Built-in basic highlighting.",
+      "version": "1.3.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-powershell-1.2.0.zip",
-      "sha256": "ec2d05ce11507f3b5ef0837b68521406d1d7ce665bc2c7ca06f39bef0751e34c",
-      "size": 3758,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-powershell-1.3.0.zip",
+      "sha256": "43cda3c80e89f06cbc0595481631901d8606ba79b02f28227d3552e1e783583a",
+      "size": 4192,
       "extensions": [
         ".ps1",
         ".psm1",
@@ -323,19 +338,27 @@
     {
       "id": "lang-python",
       "name": "Python",
-      "description": "Hover hints, parameters, go to definition, completion and error checking — the basedpyright server (MIT, based on Pyright; installed into the plugin folder on the first .py file, with your consent). Snippets and typing rules. Highlighting — grammars from VS Code.",
-      "version": "1.4.0",
+      "description": "Hover hints, parameters, go to definition, completion and error checking — the basedpyright server (MIT, based on Pyright; installed into the plugin folder on the first .py file, with your consent). Debugging — debugpy (MIT, installed with your consent when you first press F5). Snippets and typing rules. Highlighting — grammars from VS Code.",
+      "version": "1.6.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-python-1.4.0.zip",
-      "sha256": "8e08a4095faa3c557b96841d523ad6071afc8e047f7386cdf7e5c763fe88916a",
-      "size": 17227,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-python-1.6.0.zip",
+      "sha256": "f5eeb3a9a1e8ddf8ead0122ef02b6827f88a6301804a8a371ae46e9ce013e5a3",
+      "size": 17860,
       "extensions": [
         ".py",
         ".pyw",
         ".pyi"
       ],
       "tools": [
+        {
+          "id": "debugpy",
+          "name": "debugpy",
+          "sizes": {
+            "win-x64": 5374857,
+            "win-arm64": 5374857
+          }
+        },
         {
           "id": "python",
           "name": "Python",
@@ -353,7 +376,7 @@
       "version": "1.0.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-toml-1.0.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-toml-1.0.0.zip",
       "sha256": "6b3d87e2f9b7e2c7db0b91c926284ca545ff59582f89066c8d0635785eb21be0",
       "size": 3963,
       "extensions": [
@@ -367,13 +390,13 @@
     {
       "id": "lang-typescript",
       "name": "TypeScript and JavaScript",
-      "description": "Highlighting (grammars from VS Code), typing rules (comments, JSDoc, bracket pairs), snippets and the typescript-language-server: completion and error checking. The server is installed with npm on the first file, with your consent.",
-      "version": "1.2.0",
+      "description": "Highlighting (grammars from VS Code), typing rules (comments, JSDoc, bracket pairs), snippets and the typescript-language-server: completion and error checking. The server is installed with npm on the first file, with your consent. Debugging of Node.js programs — js-debug, the JavaScript debugger of VS Code (MIT, installed with your consent when you first press F5; runs on the IDE's Node.js).",
+      "version": "1.3.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-typescript-1.2.0.zip",
-      "sha256": "ef853838c1eff2a80fa382fc77b56aa15624c9fb3a45930b1cc21c1b99867ba5",
-      "size": 83949,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-typescript-1.3.0.zip",
+      "sha256": "c53ff96d85be5241a56bd3962d9ddacb394f70e6d1b6debf3ed900552d2c4f6c",
+      "size": 84682,
       "extensions": [
         ".ts",
         ".cts",
@@ -385,6 +408,16 @@
         ".cjs",
         "jakefile",
         ".jsx"
+      ],
+      "tools": [
+        {
+          "id": "js-debug",
+          "name": "js-debug",
+          "sizes": {
+            "win-x64": 1265567,
+            "win-arm64": 1265567
+          }
+        }
       ]
     },
     {
@@ -394,7 +427,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-xml-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-xml-1.1.0.zip",
       "sha256": "680a57c755f84631f20e54412a3108a0c1e5b15f0385d6582dfada5694caa984",
       "size": 3820,
       "extensions": [
@@ -454,7 +487,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/lang-yaml-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-yaml-1.1.0.zip",
       "sha256": "615b92f369d61ef02224351b7af01c9a7954838314e5664312098293c20ce403",
       "size": 2266,
       "extensions": [
@@ -469,12 +502,12 @@
       "id": "locale-ru",
       "name": "Russian Language Pack",
       "description": "The IDE and its built-in plugins in Russian. Choose the language in Settings → Appearance.",
-      "version": "1.4.0",
+      "version": "1.5.0",
       "apiVersion": 6,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v6/locale-ru-1.4.0.zip",
-      "sha256": "488cf7e6110768d4ed0a4ebd61f4952a121497b79ad9a0ddc61867ea4fedf1f6",
-      "size": 49669
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/locale-ru-1.5.0.zip",
+      "sha256": "293cd9f45650b42ba681e6824b588d133fec16c997cea655fdcab9b943df70ae",
+      "size": 52733
     }
   ],
   "bundles": [
