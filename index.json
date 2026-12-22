@@ -5,12 +5,12 @@
       "id": "agents",
       "name": "AI Agents",
       "description": "The Agents panel on the right: Codex with your ChatGPT subscription through the Agent Client Protocol. Answers as they are generated, the agent's commands with their output, the agent's questions as buttons. The adapter and Node.js are installed only with your consent; your Codex from VS Code is picked up by itself. Claude Code with your Claude subscription — the official program in a terminal tab (it signs in by itself).",
-      "version": "0.5.0",
+      "version": "0.5.1",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/agents-0.5.0.zip",
-      "sha256": "8f2db3622be44d2f0c468ead15a92727ae790116c64c509a870cdbd0aeb50f3d",
-      "size": 145615
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/agents-0.5.1.zip",
+      "sha256": "25c155dbcad5899918f9cd2e59b40e18b1c2ebb492a008c4c156ad905ef70ac5",
+      "size": 163622
     },
     {
       "id": "git",
@@ -19,9 +19,9 @@
       "version": "1.3.0",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/git-1.3.0.zip",
-      "sha256": "848f7809d8e8cfb0793b919fc22de5bbe702e6adbdf256a348c7a97d8b1bc816",
-      "size": 99903
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/git-1.3.0.zip",
+      "sha256": "cfca8ebedf681abf6f5c7e9f14b87a0432a273592a3a15128bffbf7c2cee88fc",
+      "size": 99905
     },
     {
       "id": "markdown-preview",
@@ -30,9 +30,9 @@
       "version": "1.1.0",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/markdown-preview-1.1.0.zip",
-      "sha256": "282d48c78b517216217755b5ec7a3c511f95e3ebe06d4035f1aaf142819ecad7",
-      "size": 242337
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/markdown-preview-1.1.0.zip",
+      "sha256": "5c74444aa31f5f7a881a4d847067b350017a6e8b2e9ff21fef754b14493db7d6",
+      "size": 242343
     },
     {
       "id": "sftp",
@@ -41,9 +41,9 @@
       "version": "1.2.0",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/sftp-1.2.0.zip",
-      "sha256": "e7c063c59537c666e68fdd9b651f1e3e8cbbeb9fa413103160a6308eb4bb4a64",
-      "size": 3187488
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/sftp-1.2.0.zip",
+      "sha256": "1fc3c57eed3f5c512e9085b85e5138cc7e8a409777812106da315b9922f647b9",
+      "size": 3187492
     },
     {
       "id": "wordpress",
@@ -52,9 +52,9 @@
       "version": "1.0.0",
       "apiVersion": 6,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/wordpress-1.0.0.zip",
-      "sha256": "300e83edc6696149fdd777d00f27a6ae1fd7077223981e1abc3b7d905dd490c3",
-      "size": 40775,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/wordpress-1.0.0.zip",
+      "sha256": "b014e04f02270191828d7f8820dbbee5f1ca90a3420d11a3eb45c68125fbc53b",
+      "size": 40773,
       "tools": [
         {
           "id": "phpcs-wordpress",
@@ -81,7 +81,7 @@
       "version": "1.6.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-cpp-1.6.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-cpp-1.6.0.zip",
       "sha256": "174a068809ac33543d9c177d7feb6670d8e4f454620fbaac09b93a523f2b52b3",
       "size": 6250,
       "extensions": [
@@ -106,6 +106,10 @@
         ".ixx",
         ".tpp",
         ".txx"
+      ],
+      "debugs": [
+        "c",
+        "cpp"
       ],
       "tools": [
         {
@@ -141,12 +145,15 @@
       "version": "1.5.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-csharp-1.5.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-csharp-1.5.0.zip",
       "sha256": "d516674669786afce8f0e919122686fa2b473055bef218f9d885d721ed1c884b",
       "size": 16513,
       "extensions": [
         ".cs",
         ".csx"
+      ],
+      "debugs": [
+        "csharp"
       ],
       "tools": [
         {
@@ -170,12 +177,12 @@
       "id": "lang-css",
       "name": "CSS, SCSS, Less",
       "description": "Hints for properties and values (with browser support), validation, completion — the CSS server from VS Code (vscode-langservers-extracted, MIT; installed into the plugin folder on the first file). Snippets and typing rules for CSS, SCSS and Less. Highlighting — grammars from VS Code.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-css-1.2.0.zip",
-      "sha256": "1748b8ed6c72a564f30cdb76f4fe6da2d4560c31d23ef9203960c06fdb6a3708",
-      "size": 45214,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-css-1.3.0.zip",
+      "sha256": "b6de2a66019ad1b0d330a21b844775884e68301148224644380f7cf1b85cdf58",
+      "size": 49549,
       "extensions": [
         ".css",
         ".scss",
@@ -189,7 +196,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-hlsl-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-hlsl-1.1.0.zip",
       "sha256": "79a08ac1e012e0693c8d399ef8fa481b7cba9d1936c63d619da9549c5e9b4a10",
       "size": 12353,
       "extensions": [
@@ -215,12 +222,12 @@
       "id": "lang-html",
       "name": "HTML",
       "description": "Hints for tags and attributes, validation, completion (including CSS and JS inside the page) — the HTML server from VS Code (vscode-langservers-extracted, MIT; installed into the plugin folder on the first file). Snippets and typing rules. Highlighting — grammars from VS Code.",
-      "version": "1.2.0",
+      "version": "1.3.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-html-1.2.0.zip",
-      "sha256": "2070da3275034fbfc57d87e37229680f5427d02e0651f0af0e47b90beef52569",
-      "size": 17536,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-html-1.3.0.zip",
+      "sha256": "ab6c96105eed9b49ae2e63e45682f0a4c2be371e9bd75554c043599907604ef2",
+      "size": 21873,
       "extensions": [
         ".html",
         ".htm",
@@ -231,12 +238,12 @@
       "id": "lang-json",
       "name": "JSON",
       "description": "Hints and validation by schemas (package.json, tsconfig.json, composer.json, appsettings.json and others from schemastore.org), completion of keys and values — the JSON server from VS Code (vscode-langservers-extracted, MIT; installed into the plugin folder on the first file). Typing rules. Built-in basic highlighting.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-json-1.1.0.zip",
-      "sha256": "d0da7e2abd8c578fbc5bb3edb7282636c45fc00c29fa3b41da9fb1beac4c9ad2",
-      "size": 2452,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-json-1.2.0.zip",
+      "sha256": "c893fc96f7d0d15553764c7fb600c57a6387ceda3b357531818e895a415c37ee",
+      "size": 6787,
       "extensions": [
         ".json",
         ".webmanifest",
@@ -264,7 +271,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-markdown-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-markdown-1.1.0.zip",
       "sha256": "e3b07571412f528e518436725910c7f38181e736cb89b5d31efb8c8e877fbced",
       "size": 3252,
       "extensions": [
@@ -282,15 +289,18 @@
       "id": "lang-php",
       "name": "PHP",
       "description": "Hover hints, parameters, go to definition, completion and error checking — the Intelephense server (installed into the plugin folder on the first .php file, with your consent; the free part). Snippets and typing rules; outside <?php ?> the HTML rules apply. Highlighting — grammars from VS Code. If PHP or Composer is not on the computer, they can be downloaded into the IDE's folder (Settings → Tools): PHP 8.6 for Windows x64 and Composer 2.11, visible only to terminals and runs in the IDE. Debugging — php-debug, the Xdebug adapter of VS Code (MIT, installed with your consent when you first press F5; runs on the IDE's Node.js); PHP itself needs the Xdebug extension: a script is debugged with a PHP that has it (set \"runtimeExecutable\" in .ide/launch.json), a site — with “PHP: Listen for Xdebug”.",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-php-1.6.0.zip",
-      "sha256": "6915938c45789662fb789f7acb0074604bebc8319f65e363b35ba7f71d6a2972",
-      "size": 36992,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-php-1.7.0.zip",
+      "sha256": "42ba5f91b98cd2c43ef5dc4af92168a415112b3f62d6dfe4beb7161755f0b97b",
+      "size": 51482,
       "extensions": [
         ".php",
         ".phtml"
+      ],
+      "debugs": [
+        "php"
       ],
       "tools": [
         {
@@ -324,7 +334,7 @@
       "version": "1.3.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-powershell-1.3.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-powershell-1.3.0.zip",
       "sha256": "43cda3c80e89f06cbc0595481631901d8606ba79b02f28227d3552e1e783583a",
       "size": 4192,
       "extensions": [
@@ -333,22 +343,28 @@
         ".psd1",
         ".pssc",
         ".psrc"
+      ],
+      "debugs": [
+        "powershell"
       ]
     },
     {
       "id": "lang-python",
       "name": "Python",
       "description": "Hover hints, parameters, go to definition, completion and error checking — the basedpyright server (MIT, based on Pyright; installed into the plugin folder on the first .py file, with your consent). Debugging — debugpy (MIT, installed with your consent when you first press F5). Snippets and typing rules. Highlighting — grammars from VS Code.",
-      "version": "1.6.0",
+      "version": "1.7.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-python-1.6.0.zip",
-      "sha256": "f5eeb3a9a1e8ddf8ead0122ef02b6827f88a6301804a8a371ae46e9ce013e5a3",
-      "size": 17860,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-python-1.7.0.zip",
+      "sha256": "715f5c7344ed6ea958164c1518ed05596812cdedbf400603e90996b449a7ee02",
+      "size": 18548,
       "extensions": [
         ".py",
         ".pyw",
         ".pyi"
+      ],
+      "debugs": [
+        "python"
       ],
       "tools": [
         {
@@ -376,7 +392,7 @@
       "version": "1.0.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-toml-1.0.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-toml-1.0.0.zip",
       "sha256": "6b3d87e2f9b7e2c7db0b91c926284ca545ff59582f89066c8d0635785eb21be0",
       "size": 3963,
       "extensions": [
@@ -390,13 +406,13 @@
     {
       "id": "lang-typescript",
       "name": "TypeScript and JavaScript",
-      "description": "Highlighting (grammars from VS Code), typing rules (comments, JSDoc, bracket pairs), snippets and the typescript-language-server: completion and error checking. The server is installed with npm on the first file, with your consent. Debugging of Node.js programs — js-debug, the JavaScript debugger of VS Code (MIT, installed with your consent when you first press F5; runs on the IDE's Node.js).",
-      "version": "1.3.0",
+      "description": "Highlighting (grammars from VS Code), typing rules (comments, JSDoc, bracket pairs), snippets and the typescript-language-server: completion and error checking. The server is installed with npm on the first file, with your consent. Debugging of Node.js programs and of pages in Chrome or Edge — js-debug, the JavaScript debugger of VS Code (MIT, installed with your consent when you first press F5; runs on the IDE's Node.js).",
+      "version": "1.4.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-typescript-1.3.0.zip",
-      "sha256": "c53ff96d85be5241a56bd3962d9ddacb394f70e6d1b6debf3ed900552d2c4f6c",
-      "size": 84682,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-typescript-1.4.0.zip",
+      "sha256": "d0f7cea9b1c8e3b938b7dcb1827f70f01b83c32a5a5fa4c2908a3284d1906956",
+      "size": 85852,
       "extensions": [
         ".ts",
         ".cts",
@@ -408,6 +424,11 @@
         ".cjs",
         "jakefile",
         ".jsx"
+      ],
+      "debugs": [
+        "javascript",
+        "typescript",
+        "html"
       ],
       "tools": [
         {
@@ -427,7 +448,7 @@
       "version": "1.1.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-xml-1.1.0.zip",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-xml-1.1.0.zip",
       "sha256": "680a57c755f84631f20e54412a3108a0c1e5b15f0385d6582dfada5694caa984",
       "size": 3820,
       "extensions": [
@@ -484,12 +505,12 @@
       "id": "lang-yaml",
       "name": "YAML",
       "description": "Hints and validation by schemas (GitHub Actions, docker-compose, Kubernetes, OpenAPI and others from schemastore.org — the schema is chosen by the file name), completion of keys and values, formatting, outline — Red Hat's yaml-language-server (MIT; npm, installed into the plugin folder on the first .yaml file, with your consent). Typing rules. Built-in basic highlighting.",
-      "version": "1.1.0",
+      "version": "1.2.0",
       "apiVersion": 1,
       "kind": "language",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/lang-yaml-1.1.0.zip",
-      "sha256": "615b92f369d61ef02224351b7af01c9a7954838314e5664312098293c20ce403",
-      "size": 2266,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/lang-yaml-1.2.0.zip",
+      "sha256": "70f0e605e1f1c27a0391b7fc3bc435bc7ac4c76f1d2f3fc714d084177476b243",
+      "size": 5169,
       "extensions": [
         ".yaml",
         ".yml",
@@ -502,12 +523,12 @@
       "id": "locale-ru",
       "name": "Russian Language Pack",
       "description": "The IDE and its built-in plugins in Russian. Choose the language in Settings → Appearance.",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "apiVersion": 6,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v7/locale-ru-1.5.0.zip",
-      "sha256": "293cd9f45650b42ba681e6824b588d133fec16c997cea655fdcab9b943df70ae",
-      "size": 52733
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v8/locale-ru-1.6.0.zip",
+      "sha256": "7b746559f2021f8fe4d4184c141a50049663e7b00d5284e79646403dc1241c3e",
+      "size": 53058
     }
   ],
   "bundles": [
