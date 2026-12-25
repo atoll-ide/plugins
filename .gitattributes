@@ -1,3 +1,4 @@
 # The signature covers the exact bytes of index.json: git must never change its line endings.
 index.json -text
 index.json.sig -text
+*.webp binary
