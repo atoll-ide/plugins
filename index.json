@@ -12,9 +12,6 @@
       "readme": "# AI Agents\n\nCoding agents inside the IDE: a chat on the right that knows your project, and the official Claude Code in a terminal tab.\n\n## What it does\n\n- **Codex in the chat** with your ChatGPT subscription: answers as they are written, the commands the agent runs with their output, its questions as buttons.\n- **Changes under your control:** after each turn you see every changed file, open the difference, keep it or undo it.\n- **Context:** the open file goes along with a message, unsaved edits too; other files are attached or dragged from Explorer.\n- **Past conversations** of the folder: open one and go on.\n- **MCP servers:** your own list and the project's `.mcp.json` or `.vscode/mcp.json`. A server from the project waits for your approval.\n- **Other agents** of the ACP registry: Gemini CLI, GitHub Copilot, Grok, Qwen Code, OpenCode, goose and more. OpenCode, Cline and Qwen Code also work with OpenRouter and local models.\n- **Claude Code** in a terminal tab with your Claude subscription: a new conversation, the last one, or one you choose.\n\n## Getting started\n\n1. Open a project folder and trust it: agents run commands in it.\n2. Open the Agents panel, choose the agent and agree to the download.\n3. Sign in. For Codex the browser opens; the IDE never sees the password.\n\n## What is downloaded\n\n- The adapter of the chosen agent and Node.js, into the IDE's folder. A Codex that is already on the computer, for example from VS Code, is used.\n- Claude Code is installed by Anthropic's own installer in a terminal tab.\n\n## Good to know\n\n- Claude in the chat works only with an API key; a Claude subscription works in the terminal tab.\n- Full access lets an agent read and change any file without asking. Turn it on only for projects you trust.\n",
       "apiVersion": 7,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/agents-0.6.1.zip",
-      "sha256": "b929268a8949440dce080b979a9a2fb96e27d6675733c00b208e472faf227ded",
-      "size": 163823,
       "screenshots": [
         {
           "file": "screenshots/agents/menu.webp",
@@ -26,7 +23,10 @@
           "sha256": "f465b8fafd8e4577b7fb793449fda538e789e2f07e8d6c38b2745a324254559b",
           "caption": "Agents of the ACP registry"
         }
-      ]
+      ],
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/agents-0.6.1.zip",
+      "sha256": "b929268a8949440dce080b979a9a2fb96e27d6675733c00b208e472faf227ded",
+      "size": 163823
     },
     {
       "id": "git",
@@ -38,9 +38,6 @@
       "readme": "# Git\n\nEveryday Git without leaving the editor.\n\n## What it does\n\n- **Changes:** stage files, look at the differences, commit.\n- **Branches:** switch, create, merge and rebase; compare two branches.\n- **History** with a graph of branches; cherry-pick a commit from it.\n- **Pull, push and fetch** from the panel or the palette.\n- **Stash:** put changes aside and bring them back later.\n- **Conflicts:** resolve them in the IDE, then continue, skip or undo.\n- **In the editor:** changed lines in the margin, the author of every line (blame).\n- **In the file tree and the terminal:** marks on changed files, completion of branch names.\n\n## Getting started\n\nOpen a folder with a repository and press `Ctrl+Shift+G`. All commands are in the palette: `Ctrl+Shift+P`, then type \"Git\".\n\n## Good to know\n\n- Git itself has to be on the computer: [git-scm.com](https://git-scm.com).\n- In a folder you do not trust, Git is not started: a repository can bring its own programs.\n",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/git-1.3.0.zip",
-      "sha256": "5ac87b0af877ee4ae02e251622a5eb33705164506df0b5be3ec79fc886aece5a",
-      "size": 99906,
       "screenshots": [
         {
           "file": "screenshots/git/changes.webp",
@@ -52,7 +49,10 @@
           "sha256": "f8f9495e22bbe066308a4cb833997dc57e30355b5b4f90d74751ee3eb235787f",
           "caption": "The history with a graph of branches"
         }
-      ]
+      ],
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/git-1.3.0.zip",
+      "sha256": "5ac87b0af877ee4ae02e251622a5eb33705164506df0b5be3ec79fc886aece5a",
+      "size": 99906
     },
     {
       "id": "markdown-preview",
@@ -64,16 +64,16 @@
       "readme": "# Markdown Preview\n\nShows a Markdown file as a page, next to the code or instead of it.\n\n## What it does\n\n- Three views: the code, both side by side, the page alone.\n- The page scrolls with the code; a double click on a paragraph goes to its line.\n- Links open: web pages in the browser, project files in a tab, headings on the page itself.\n- Export to HTML in the colors of your theme.\n\n## Getting started\n\nOpen a `.md` file and press `Ctrl+Shift+V`, or use the buttons above the editor.\n\n## Good to know\n\nThe Markdown language plugin is separate: it adds completion of links and checks broken ones.\n",
       "apiVersion": 4,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/markdown-preview-1.1.0.zip",
-      "sha256": "7ce89b47ddb50d007792de861afe01ed04259051964f5bc1d6e4cba5fc4d7aee",
-      "size": 242339,
       "screenshots": [
         {
           "file": "screenshots/markdown-preview/side-by-side.webp",
           "sha256": "2a04094b3491d220010df8483ee24e9e24953f08198f5222721dbd31817aab1c",
           "caption": "The code and the page side by side"
         }
-      ]
+      ],
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/markdown-preview-1.1.0.zip",
+      "sha256": "7ce89b47ddb50d007792de861afe01ed04259051964f5bc1d6e4cba5fc4d7aee",
+      "size": 242339
     },
     {
       "id": "sftp",
@@ -86,16 +86,16 @@
       "readme": "# Server Sync\n\nKeeps a project folder and a folder on a server the same, over SFTP or FTPS. Made for sites on ordinary hosting: edit here, send only what changed.\n\n## What it does\n\n- **Compares three states:** your files, the files on the server and what they were after the last sync. So it knows who changed what.\n- **Shows a plan first:** what goes up, what comes down, what is in conflict. Nothing changes before you press Run.\n- **Deletes only with your permission,** a separate check box.\n- **Conflicts:** look at both versions side by side and choose.\n- **Upload on save,** if you turn it on and the file on the server has not changed.\n- **Exclusions** as in `.gitignore`, with a ready set for WordPress: uploads, cache, backups.\n\n## Getting started\n\n1. Open the Server panel and add a server: the address, the user, a password, an SSH key or ssh-agent.\n2. At the first connection compare the fingerprint with the one your hosting shows.\n3. Choose the folder on the server and compare.\n\n## Good to know\n\n- Plain FTP without encryption is not supported: the password would travel in the open.\n- Passwords are kept in Windows Credential Manager, encrypted for your Windows account.\n- Have a backup of the site before the first sync.\n",
       "apiVersion": 5,
       "kind": "feature",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/sftp-1.3.0.zip",
-      "sha256": "13a0c18a9e187dc56a0aa35b9d425574936453701bbf9f321186ce6a5ae227ef",
-      "size": 3189890,
       "screenshots": [
         {
           "file": "screenshots/sftp/plan.webp",
           "sha256": "51277823a58e1d81703a610dc6a4f0413af1854c4d7df58433e8650eac65016d",
           "caption": "The plan of a sync: nothing changes before Run"
         }
-      ]
+      ],
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/sftp-1.3.0.zip",
+      "sha256": "13a0c18a9e187dc56a0aa35b9d425574936453701bbf9f321186ce6a5ae227ef",
+      "size": 3189890
     },
     {
       "id": "wordpress",
@@ -107,6 +107,23 @@
       "readme": "# WordPress\n\nFor those who write themes, plugins and whole sites on WordPress.\n\n## What it does\n\n- **Hints** for WordPress functions, classes and hooks.\n- **Snippets** that start with `wp-`: a plugin and theme header, a post type, a shortcode, a REST route, AJAX, a nonce and more.\n- **Coding standards:** files are checked on open and save (PHP_CodeSniffer with WordPress Coding Standards), many problems are fixed by one command.\n- **The Hooks panel:** every action and filter of the folder, a click opens the place.\n- **WP-CLI** from the palette: caches, permalinks, lists of plugins and themes, updates, any command of your own.\n\n## Getting started\n\nOpen a site, its `wp-content`, a theme or a plugin: the plugin finds out by itself that it is WordPress. In other folders it does nothing.\n\n## What is downloaded\n\nPHP_CodeSniffer with the standards (2.3 MB) and WP-CLI (5.6 MB), each when first needed and after you agree. They need PHP: the PHP plugin can install it.\n\n## Good to know\n\n- The PHP plugin has to be on: it brings the language itself.\n- Checks and WP-CLI run code of the folder, so only in one you trust.\n- Commands that change the site ask first. Make a backup before updates.\n",
       "apiVersion": 6,
       "kind": "feature",
+      "screenshots": [
+        {
+          "file": "screenshots/wordpress/standards.webp",
+          "sha256": "f063917d01c17bf133585120baa17013f1793afa2c8d5c1c043a1aae93babab5",
+          "caption": "A check against the WordPress Coding Standards"
+        },
+        {
+          "file": "screenshots/wordpress/hint.webp",
+          "sha256": "18c1b172e94f8d62cd5df1e147fdd365e79e7849628c98ed4220eb2232e2d937",
+          "caption": "A hint for a WordPress function"
+        },
+        {
+          "file": "screenshots/wordpress/hooks.webp",
+          "sha256": "16999feb7ca003c6ec764553ef9670c4380b3e416c7109ecafb7e9fabd07b7ba",
+          "caption": "The hooks of the folder"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/wordpress-1.0.0.zip",
       "sha256": "74299778abeefb5e24cd02ff3fe12de7b2c090b580e65b960c06f52ac3afa4c3",
       "size": 40778,
@@ -127,23 +144,6 @@
             "win-arm64": 5828830
           }
         }
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/wordpress/standards.webp",
-          "sha256": "f063917d01c17bf133585120baa17013f1793afa2c8d5c1c043a1aae93babab5",
-          "caption": "A check against the WordPress Coding Standards"
-        },
-        {
-          "file": "screenshots/wordpress/hint.webp",
-          "sha256": "18c1b172e94f8d62cd5df1e147fdd365e79e7849628c98ed4220eb2232e2d937",
-          "caption": "A hint for a WordPress function"
-        },
-        {
-          "file": "screenshots/wordpress/hooks.webp",
-          "sha256": "16999feb7ca003c6ec764553ef9670c4380b3e416c7109ecafb7e9fabd07b7ba",
-          "caption": "The hooks of the folder"
-        }
       ]
     },
     {
@@ -156,6 +156,13 @@
       "readme": "# Xray\n\nA proxy for the IDE through [Xray-core](https://github.com/XTLS/Xray-core): when plugins, language servers or agents cannot be reached directly.\n\n## What it does\n\n- Takes a subscription address, `vless`, `vmess`, `trojan` and `ss` links, or a client config of Xray.\n- Sends through the server the IDE's downloads and what the IDE starts: terminals, git over https, npm, agents.\n- Shows the country sites see you in, and how fast the server answers.\n- Can connect when the IDE starts.\n\n## Getting started\n\n1. Open the Xray panel and add what your provider gave you.\n2. Agree to the download of Xray-core (about 16 MB).\n3. Choose a server and connect. Open new terminals: the old ones keep the old connection.\n\n## Good to know\n\n- The rest of the computer is not touched, no system setting is changed.\n- If the connection breaks, nothing silently goes around the proxy: the IDE asks what to do.\n- Links are kept encrypted, the key is in Windows Credential Manager.\n- Not through the proxy: SSH and SFTP, the web commands of Windows PowerShell 5.1.\n",
       "apiVersion": 7,
       "kind": "feature",
+      "screenshots": [
+        {
+          "file": "screenshots/xray/servers.webp",
+          "sha256": "7b23f501b1d8330dd3d222913160f40444ed406187676734d1c65c8b1d0e92c9",
+          "caption": "The list of servers"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/xray-1.0.0.zip",
       "sha256": "8b76e94807af41a52d3837c512dae024769e40d2dfbd8ec66d55726ab69954c8",
       "size": 42058,
@@ -167,13 +174,6 @@
             "win-x64": 16697596,
             "win-arm64": 15008516
           }
-        }
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/xray/servers.webp",
-          "sha256": "7b23f501b1d8330dd3d222913160f40444ed406187676734d1c65c8b1d0e92c9",
-          "caption": "The list of servers"
         }
       ]
     },
@@ -187,6 +187,13 @@
       "readme": "# C/C++\n\nC and C++ with the clangd server and a free compiler.\n\n## What it does\n\n- **Hints:** completion, parameters, documentation on hover, errors as you type.\n- **Navigation:** go to definition, references, symbols of the file.\n- **Run and debug:** `Ctrl+F5` builds and runs the open file, `F5` stops at breakpoints.\n- **CMake projects:** a build appears in the list next to ▶.\n- **Snippets:** `main`, `inc`, `for`, `class`, `struct` and others.\n\n## Getting started\n\nOpen a `.c` or `.cpp` file and agree to install clangd. If there is no compiler, install the free one in Settings → Tools: no administrator rights needed.\n\n## What is downloaded\n\n- clangd: 28 MB, on the first C or C++ file.\n- The free compiler (LLVM/Clang + MinGW): 182 MB. It has its own clangd and the debugger.\n- CMake (54 MB) and Ninja (0.3 MB), only for CMake projects.\n\n## Good to know\n\n- A project with a build needs `compile_commands.json` (CMake makes it, the IDE turns that on) or `compile_flags.txt` in the root: from it clangd knows where the headers are.\n- To debug a CMake or other project, add a configuration of type `lldb-dap` to `.ide/launch.json` with the path to the program.\n- The Microsoft compiler works too: Settings → Tools → C++.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-cpp/hint.webp",
+          "sha256": "b5f06c5ea7f6c9dab2569d483552874b5b3fa0cbde1b314432bec552fbdfc729",
+          "caption": "A hint for a method, and an error below"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-cpp-1.6.0.zip",
       "sha256": "174a068809ac33543d9c177d7feb6670d8e4f454620fbaac09b93a523f2b52b3",
       "size": 6250,
@@ -242,13 +249,6 @@
             "win-arm64": 186213427
           }
         }
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-cpp/hint.webp",
-          "sha256": "b5f06c5ea7f6c9dab2569d483552874b5b3fa0cbde1b314432bec552fbdfc729",
-          "caption": "A hint for a method, and an error below"
-        }
       ]
     },
     {
@@ -261,6 +261,13 @@
       "readme": "# C#\n\nC# with Roslyn, Microsoft's own language server.\n\n## What it does\n\n- **Hints:** completion, parameters, documentation on hover, errors as you type.\n- **Navigation:** go to definition, references, symbols.\n- **Projects** (`.sln`, `.slnx`, `.csproj`) are found by themselves.\n- **Run and debug:** `F5` builds the project and stops at breakpoints, `Ctrl+F5` runs it. A single `.cs` file runs too.\n- **Snippets:** `cw`, `prop`, `class`, `foreach`, `for`, `try`.\n\n## Getting started\n\nYou need the .NET SDK 10 or newer. If it is not there, Settings → Tools installs it into the IDE's folder. Then open a `.cs` file and agree to install the server.\n\n## What is downloaded\n\n- The Roslyn language server, a .NET tool.\n- The .NET SDK, about 290 MB, only if you ask for it.\n- The debugger netcoredbg, 3.4 MB, on the first `F5` (x64 only).\n\n## Good to know\n\n- The server's telemetry is off.\n- There are no visual designers for WinForms and WPF.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-csharp/hint.webp",
+          "sha256": "74439f17754dfa147ce308894c8d2a3503970ed1b343cc8dd467b4bfbb06d62a",
+          "caption": "A hint with the type of a variable"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-csharp-1.5.0.zip",
       "sha256": "d516674669786afce8f0e919122686fa2b473055bef218f9d885d721ed1c884b",
       "size": 16513,
@@ -287,13 +294,6 @@
             "win-arm64": 303618098
           }
         }
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-csharp/hint.webp",
-          "sha256": "74439f17754dfa147ce308894c8d2a3503970ed1b343cc8dd467b4bfbb06d62a",
-          "caption": "A hint with the type of a variable"
-        }
       ]
     },
     {
@@ -306,6 +306,13 @@
       "readme": "# CSS, SCSS, Less\n\nStyles with the CSS server of VS Code.\n\n## What it does\n\n- Completion of properties and values; the hint shows which browsers support them.\n- Errors: unknown properties, broken syntax.\n- Go to definition and references for variables, mixins and selectors.\n- Snippets: `media`, `flexc`, `gridc`.\n\n## Getting started\n\nOpen a `.css`, `.scss` or `.less` file and agree to install the server: a small npm package on the IDE's own Node.js.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-css/hint.webp",
+          "sha256": "9f39b2f6756113c4959035d18e25350f2ec9391f934481ba863bd73ca02af6e4",
+          "caption": "What a property does and which browsers know it"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-css-1.3.0.zip",
       "sha256": "b6de2a66019ad1b0d330a21b844775884e68301148224644380f7cf1b85cdf58",
       "size": 49549,
@@ -313,13 +320,6 @@
         ".css",
         ".scss",
         ".less"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-css/hint.webp",
-          "sha256": "9f39b2f6756113c4959035d18e25350f2ec9391f934481ba863bd73ca02af6e4",
-          "caption": "What a property does and which browsers know it"
-        }
       ]
     },
     {
@@ -332,6 +332,13 @@
       "readme": "# Shaders: HLSL, GLSL, WGSL\n\nShaders for DirectX, OpenGL, Vulkan and WebGPU, and the shader files of Unreal.\n\n## What it does\n\n- Highlighting of all three languages.\n- Errors from real compilers: DirectX Shader Compiler, glslang and naga.\n- Completion of built-in functions and types, parameters, go to definition, outline, formatting.\n\n## Getting started\n\nOpen a shader and agree to install the server: 12 MB, a ready program.\n\n## Good to know\n\nFiles of game engines often include headers of the engine. When they are not in the folder, the compiler reports them as missing.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-hlsl/hint.webp",
+          "sha256": "475c06bc37c34b4e72e9c64e920c8e64e01b7ade7db389d6de6c4741a9f5d418",
+          "caption": "A hint for a built-in function"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-hlsl-1.1.0.zip",
       "sha256": "79a08ac1e012e0693c8d399ef8fa481b7cba9d1936c63d619da9549c5e9b4a10",
       "size": 12353,
@@ -352,13 +359,6 @@
         ".mesh",
         ".task",
         ".wgsl"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-hlsl/hint.webp",
-          "sha256": "475c06bc37c34b4e72e9c64e920c8e64e01b7ade7db389d6de6c4741a9f5d418",
-          "caption": "A hint for a built-in function"
-        }
       ]
     },
     {
@@ -371,6 +371,13 @@
       "readme": "# HTML\n\nPages with the HTML server of VS Code.\n\n## What it does\n\n- Completion of tags, attributes and their values, also of CSS and JavaScript inside the page.\n- Checks and formats the page.\n- **Debugging:** with the TypeScript plugin `F5` opens the page in Chrome or Edge and stops in its scripts.\n- Snippets: `html5`, `linkcss`, `scriptsrc`, `divc`.\n\n## Getting started\n\nOpen an `.html` file and agree to install the server: a small npm package on the IDE's own Node.js.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-html/hint.webp",
+          "sha256": "4e43fd012293bf1fe7205ec8b16f901eb8d3222cbf75c6945257d8eb4850512a",
+          "caption": "A hint for a tag"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-html-1.3.0.zip",
       "sha256": "ab6c96105eed9b49ae2e63e45682f0a4c2be371e9bd75554c043599907604ef2",
       "size": 21873,
@@ -378,13 +385,6 @@
         ".html",
         ".htm",
         ".xhtml"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-html/hint.webp",
-          "sha256": "4e43fd012293bf1fe7205ec8b16f901eb8d3222cbf75c6945257d8eb4850512a",
-          "caption": "A hint for a tag"
-        }
       ]
     },
     {
@@ -397,6 +397,13 @@
       "readme": "# JSON\n\nJSON that knows what belongs in the file.\n\n## What it does\n\n- Hints and checks by schemas: `package.json`, `tsconfig.json`, `composer.json`, `appsettings.json` and many more. The schema is found by the file name.\n- Completion of keys and values, descriptions on hover.\n- Errors of syntax. Comments are allowed where they are usual, as in `tsconfig.json`.\n\n## Getting started\n\nOpen a `.json` file and agree to install the server: a small npm package on the IDE's own Node.js.\n\n## Good to know\n\nSchemas come from [schemastore.org](https://www.schemastore.org), so the first hints need the internet.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-json/hint.webp",
+          "sha256": "e004c3577f783251d40b808006386bf7eddd81ad2ed827e1bb14874c704d7aea",
+          "caption": "A hint from the schema of package.json"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-json-1.2.0.zip",
       "sha256": "c893fc96f7d0d15553764c7fb600c57a6387ceda3b357531818e895a415c37ee",
       "size": 6787,
@@ -418,13 +425,6 @@
         "babel.config.json",
         ".babelrc.json",
         "typedoc.json"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-json/hint.webp",
-          "sha256": "e004c3577f783251d40b808006386bf7eddd81ad2ed827e1bb14874c704d7aea",
-          "caption": "A hint from the schema of package.json"
-        }
       ]
     },
     {
@@ -437,6 +437,13 @@
       "readme": "# Markdown\n\nFor notes and documentation of several linked files.\n\n## What it does\n\n- Completion of links to files and headings.\n- Go to the target of a link (`F12`), a hint on hover.\n- Broken links are marked.\n- Snippets: headings, lists, links, code, bold and italic.\n\n## Getting started\n\nOpen an `.md` file and agree to install the marksman server: 20 MB, a ready program.\n\n## Good to know\n\nHow the page will look is shown by another plugin, Markdown Preview; it comes with the IDE.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-markdown/hint.webp",
+          "sha256": "13ed98c7c8fc84fd8b394455f401fb50546f09cabf1fcb912593b364ce9f1dbf",
+          "caption": "The target of a link on hover"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-markdown-1.1.0.zip",
       "sha256": "e3b07571412f528e518436725910c7f38181e736cb89b5d31efb8c8e877fbced",
       "size": 3252,
@@ -449,13 +456,6 @@
         ".markdn",
         ".mdtxt",
         ".mdtext"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-markdown/hint.webp",
-          "sha256": "13ed98c7c8fc84fd8b394455f401fb50546f09cabf1fcb912593b364ce9f1dbf",
-          "caption": "The target of a link on hover"
-        }
       ]
     },
     {
@@ -468,6 +468,13 @@
       "readme": "# PHP\n\nPHP with the Intelephense server, running and debugging with Xdebug.\n\n## What it does\n\n- **Hints:** completion, parameters, documentation on hover, errors as you type.\n- **Navigation:** go to definition, references, symbols.\n- **Mixed files:** outside `<?php ?>` the rules of HTML apply.\n- **Run and debug:** `Ctrl+F5` runs the file, `F5` debugs it with Xdebug.\n- **Snippets:** `func`, `foreach`, `class`, `try`, `addaction` and others.\n\n## Getting started\n\nOpen a `.php` file and agree to install the server. If there is no PHP on the computer, Settings → Tools installs PHP 8.6 and Composer into the IDE's folder: only the IDE's terminals and runs see them.\n\n## What is downloaded\n\n- Intelephense, an npm package on the IDE's own Node.js.\n- PHP (38 MB) and Composer (3.6 MB), x64, only if you ask for them.\n- php-debug: 1.7 MB, on the first `F5`.\n\n## Good to know\n\n- Intelephense is not open source. The free part is here; rename and a few other features need its paid key.\n- Debugging needs a PHP with Xdebug: XAMPP, Laragon and Local have it. For PHP 8.6 there is no Xdebug on Windows yet.\n- For a site in the browser there is a configuration that listens for Xdebug.\n- For WordPress there is a separate plugin.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-php/hint.webp",
+          "sha256": "298ebeb2f00f2cfc99b984b609c768845563d96be62d678a3d350d7d8c82889f",
+          "caption": "A hint for a function of PHP"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-php-1.7.0.zip",
       "sha256": "42ba5f91b98cd2c43ef5dc4af92168a415112b3f62d6dfe4beb7161755f0b97b",
       "size": 51482,
@@ -501,13 +508,6 @@
             "win-x64": 3815650
           }
         }
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-php/hint.webp",
-          "sha256": "298ebeb2f00f2cfc99b984b609c768845563d96be62d678a3d350d7d8c82889f",
-          "caption": "A hint for a function of PHP"
-        }
       ]
     },
     {
@@ -520,6 +520,13 @@
       "readme": "# PowerShell\n\nScripts with Microsoft's own PowerShell Editor Services.\n\n## What it does\n\n- Completion of commands, parameters and variables; help on hover.\n- Go to definition, references, outline, formatting.\n- Checks by PSScriptAnalyzer: typical mistakes and bad habits.\n- **Debugging:** `F5` stops at breakpoints; nothing more is downloaded for it.\n- Snippets: `function`, `param`, `foreach`, `try`, `help`.\n\n## Getting started\n\nOpen a `.ps1` file and agree to install the server: 20 MB.\n\n## Good to know\n\nThe server runs in PowerShell 7 if it is installed, otherwise in Windows PowerShell 5.1.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-powershell/hint.webp",
+          "sha256": "230f0e4f935f8a8688fd24c4788207b203f9c4160264874d9c970b6c23baaa56",
+          "caption": "Help for a command, and an alias underlined"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-powershell-1.3.0.zip",
       "sha256": "43cda3c80e89f06cbc0595481631901d8606ba79b02f28227d3552e1e783583a",
       "size": 4192,
@@ -532,13 +539,6 @@
       ],
       "debugs": [
         "powershell"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-powershell/hint.webp",
-          "sha256": "230f0e4f935f8a8688fd24c4788207b203f9c4160264874d9c970b6c23baaa56",
-          "caption": "Help for a command, and an alias underlined"
-        }
       ]
     },
     {
@@ -551,6 +551,13 @@
       "readme": "# Python\n\nPython with type checking and a debugger.\n\n## What it does\n\n- **Hints:** completion, parameters, documentation on hover.\n- **Checks** of types and names as you type, by basedpyright.\n- **Navigation:** go to definition and references.\n- **Run and debug:** `Ctrl+F5` runs the file, `F5` stops at breakpoints.\n- **Snippets:** `def`, `class`, `ifmain`, `for`, `try`.\n\n## Getting started\n\nOpen a `.py` file and agree to install the server. If there is no Python on the computer, Settings → Tools installs Python 3.15 into the IDE's folder.\n\n## What is downloaded\n\n- basedpyright, an npm package on the IDE's own Node.js.\n- debugpy: 5.1 MB, on the first `F5`.\n- Python, about 36 MB, only if you ask for it.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-python/hint.webp",
+          "sha256": "c34953658c8f7b0621ea1652a63e6e2d5beb6e52940801503e539a028e13f332",
+          "caption": "A hint, and a wrong type underlined"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-python-1.7.0.zip",
       "sha256": "715f5c7344ed6ea958164c1518ed05596812cdedbf400603e90996b449a7ee02",
       "size": 18548,
@@ -579,13 +586,6 @@
             "win-arm64": 37272560
           }
         }
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-python/hint.webp",
-          "sha256": "c34953658c8f7b0621ea1652a63e6e2d5beb6e52940801503e539a028e13f332",
-          "caption": "A hint, and a wrong type underlined"
-        }
       ]
     },
     {
@@ -598,6 +598,13 @@
       "readme": "# TOML\n\nSettings files of Rust, Python and other tools.\n\n## What it does\n\n- Highlighting.\n- Completion, hints and checks by schemas: `Cargo.toml`, `pyproject.toml` and others.\n- Formatting and outline.\n\n## Getting started\n\nOpen a `.toml` file and agree to install the taplo server: 5 MB, a ready program.\n\n## Good to know\n\nSchemas come from [schemastore.org](https://www.schemastore.org), so the first hints need the internet.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-toml/error.webp",
+          "sha256": "c9d30c6b4bec6cb4b4038800841b1803edc8ce31645dfdabf26ca3c4e67d667e",
+          "caption": "A key given twice"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-toml-1.0.0.zip",
       "sha256": "6b3d87e2f9b7e2c7db0b91c926284ca545ff59582f89066c8d0635785eb21be0",
       "size": 3963,
@@ -607,13 +614,6 @@
         "pipfile",
         "uv.lock",
         "poetry.lock"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-toml/error.webp",
-          "sha256": "c9d30c6b4bec6cb4b4038800841b1803edc8ce31645dfdabf26ca3c4e67d667e",
-          "caption": "A key given twice"
-        }
       ]
     },
     {
@@ -626,6 +626,18 @@
       "readme": "# TypeScript and JavaScript\n\nJavaScript, TypeScript and React, with debugging in Node.js and in the browser.\n\n## What it does\n\n- **Hints:** completion, parameters, types on hover, errors as you type.\n- **Navigation and changes:** go to definition, references, rename, quick fixes and refactorings.\n- **Node.js:** `Ctrl+F5` runs the file, `F5` debugs it.\n- **Browser:** `F5` on an `.html` file opens it in Chrome or Edge and stops at breakpoints in the scripts.\n- **Snippets:** `log`, `fn`, `af`, `imp`, `forof`, `interface` and others.\n\n## Getting started\n\nOpen a `.js` or `.ts` file and agree to install the server. Node.js comes with it, into the IDE's folder; new terminals of the IDE get `node` and `npm` too.\n\n## What is downloaded\n\n- typescript-language-server and TypeScript, npm packages.\n- The debugger js-debug: 1.2 MB, on the first `F5`.\n\n## Good to know\n\n- A React or Vite app is debugged by its address: add a Chrome configuration with it to `.ide/launch.json` and put breakpoints in `.jsx` and `.tsx`.\n- The browser gets a profile of its own, yours is not touched.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-typescript/completion.webp",
+          "sha256": "67d2352d2c0f6afa49c45fbc7549d3ffa24ed9cefd30dc4fa4c4b9a78c1e58f0",
+          "caption": "Completion of properties"
+        },
+        {
+          "file": "screenshots/lang-typescript/hint.webp",
+          "sha256": "3a5ed58a33be02e3aa513fe99da195541fc946872dbf551adaa5627ea93081a6",
+          "caption": "A hint with the type and the comment"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-typescript-1.4.0.zip",
       "sha256": "d0f7cea9b1c8e3b938b7dcb1827f70f01b83c32a5a5fa4c2908a3284d1906956",
       "size": 85852,
@@ -655,18 +667,6 @@
             "win-arm64": 1265567
           }
         }
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-typescript/completion.webp",
-          "sha256": "67d2352d2c0f6afa49c45fbc7549d3ffa24ed9cefd30dc4fa4c4b9a78c1e58f0",
-          "caption": "Completion of properties"
-        },
-        {
-          "file": "screenshots/lang-typescript/hint.webp",
-          "sha256": "3a5ed58a33be02e3aa513fe99da195541fc946872dbf551adaa5627ea93081a6",
-          "caption": "A hint with the type and the comment"
-        }
       ]
     },
     {
@@ -679,6 +679,13 @@
       "readme": "# XML\n\nXML and its many relatives: `.csproj`, `.xaml`, `.svg`, `.config`, `.xsl`.\n\n## What it does\n\n- Checks the markup, and the content by XSD or DTD when the file names one.\n- Completion of tags and attributes by the schema.\n- Closes tags, renames both tags of a pair, formats, shows the outline.\n- Snippets: `xml`, `el`, `comment`, `cdata` and others.\n\n## Getting started\n\nOpen an `.xml` file and agree to install the LemMinX server: 16 MB, a ready program, Java is not needed.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-xml/error.webp",
+          "sha256": "16609c3467c78bbd7c56b4fc5b8c51ec9dc1b84f2c7082cb3b62950ab0b0c32b",
+          "caption": "A tag closed by another name"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-xml-1.1.0.zip",
       "sha256": "680a57c755f84631f20e54412a3108a0c1e5b15f0385d6582dfada5694caa984",
       "size": 3820,
@@ -730,13 +737,6 @@
         ".xul",
         ".xsl",
         ".xslt"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-xml/error.webp",
-          "sha256": "16609c3467c78bbd7c56b4fc5b8c51ec9dc1b84f2c7082cb3b62950ab0b0c32b",
-          "caption": "A tag closed by another name"
-        }
       ]
     },
     {
@@ -749,6 +749,13 @@
       "readme": "# YAML\n\nYAML where a mistake is seen before the deployment fails.\n\n## What it does\n\n- Hints and checks by schemas: GitHub Actions, Docker Compose, Kubernetes, OpenAPI and others. The schema is chosen by the file name.\n- Completion of keys and values, descriptions on hover.\n- Formatting and outline.\n\n## Getting started\n\nOpen a `.yaml` file and agree to install the server: an npm package on the IDE's own Node.js.\n\n## Good to know\n\nSchemas come from [schemastore.org](https://www.schemastore.org), so the first hints need the internet.\n",
       "apiVersion": 1,
       "kind": "language",
+      "screenshots": [
+        {
+          "file": "screenshots/lang-yaml/hint.webp",
+          "sha256": "2ca9a4fa2e947fb721195f0b5e823a94afee65ce9f04c7bb2b4fac73e52f3a43",
+          "caption": "A hint from the schema of Docker Compose"
+        }
+      ],
       "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-yaml-1.2.0.zip",
       "sha256": "70f0e605e1f1c27a0391b7fc3bc435bc7ac4c76f1d2f3fc714d084177476b243",
       "size": 5169,
@@ -758,13 +765,6 @@
         ".eyaml",
         ".eyml",
         ".cff"
-      ],
-      "screenshots": [
-        {
-          "file": "screenshots/lang-yaml/hint.webp",
-          "sha256": "2ca9a4fa2e947fb721195f0b5e823a94afee65ce9f04c7bb2b4fac73e52f3a43",
-          "caption": "A hint from the schema of Docker Compose"
-        }
       ]
     },
     {
@@ -773,20 +773,21 @@
       "summary": "The IDE and its plugins in Russian",
       "description": "The IDE and its built-in plugins in Russian. Choose the language in Settings → Appearance.",
       "icon": "RU",
-      "version": "1.8.0",
+      "changes": "Texts of Atoll 0.9: the history of files, updates from inside, the new Plugins, Tools and Settings pages.",
+      "version": "1.9.0",
       "readme": "# Russian Language Pack\n\nThe IDE and its plugins in Russian.\n\n## Getting started\n\nSettings → Appearance → Language → Русский, then restart. On a Russian Windows it is chosen by itself.\n\n## Good to know\n\n- Texts that are not translated yet are shown in English.\n- A mistake in the translation? Tell us in [Issues](https://github.com/atoll-ide/atoll/issues).\n- To make a pack for another language, see [docs/extensions.md](https://github.com/atoll-ide/atoll/blob/main/docs/extensions.md).\n",
       "apiVersion": 7,
       "kind": "locale",
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/locale-ru-1.8.0.zip",
-      "sha256": "f4c9fd370c5ab78ceb171029b7e7406ccf75179de02d2dc9de6b4c8672b2d310",
-      "size": 55990,
       "screenshots": [
         {
           "file": "screenshots/locale-ru/window.webp",
           "sha256": "529d5f440389ec231a5b412b08d63c47b4850daac218194ec6215ab1d01f261e",
           "caption": "The IDE in Russian"
         }
-      ]
+      ],
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v11/locale-ru-1.9.0.zip",
+      "sha256": "9ac97dedcb4fa37ccd1e3868a4a2cee83d7f8ac8d6eb58865c2fb554488d0a37",
+      "size": 77239
     }
   ],
   "bundles": [
