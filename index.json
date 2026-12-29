@@ -11,6 +11,7 @@
       "version": "0.7.0",
       "readme": "# AI Agents\n\nCoding agents inside the IDE: a chat on the right that knows your project, and the official Claude Code in a terminal tab.\n\n## What it does\n\n- **Codex in the chat** with your ChatGPT subscription: answers as they are written, the commands the agent runs with their output, its questions as buttons.\n- **Changes under your control:** after each turn you see every changed file, open the difference, keep it or undo it.\n- **Context:** the open file goes along with a message, unsaved edits too; other files are attached or dragged from Explorer.\n- **Past conversations** of the folder: open one and go on.\n- **MCP servers:** your own list and the project's `.mcp.json` or `.vscode/mcp.json`. A server from the project waits for your approval.\n- **Other agents** of the ACP registry: Gemini CLI, GitHub Copilot, Grok, Qwen Code, OpenCode, goose and more. OpenCode, Cline and Qwen Code also work with OpenRouter and local models.\n- **Claude Code** in a terminal tab with your Claude subscription: a new conversation, the last one, or one you choose.\n\n## Getting started\n\n1. Open a project folder and trust it: agents run commands in it.\n2. Open the Agents panel, choose the agent and agree to the download.\n3. Sign in. For Codex the browser opens; the IDE never sees the password.\n\n## What is downloaded\n\n- The adapter of the chosen agent and Node.js, into the IDE's folder. A Codex that is already on the computer, for example from VS Code, is used.\n- Claude Code is installed by Anthropic's own installer in a terminal tab.\n\n## Good to know\n\n- Claude in the chat works only with an API key; a Claude subscription works in the terminal tab.\n- Full access lets an agent read and change any file without asking. Turn it on only for projects you trust.\n",
       "apiVersion": 8,
+      "code": "ide",
       "kind": "feature",
       "screenshots": [
         {
@@ -37,6 +38,7 @@
       "version": "1.3.0",
       "readme": "# Git\n\nEveryday Git without leaving the editor.\n\n## What it does\n\n- **Changes:** stage files, look at the differences, commit.\n- **Branches:** switch, create, merge and rebase; compare two branches.\n- **History** with a graph of branches; cherry-pick a commit from it.\n- **Pull, push and fetch** from the panel or the palette.\n- **Stash:** put changes aside and bring them back later.\n- **Conflicts:** resolve them in the IDE, then continue, skip or undo.\n- **In the editor:** changed lines in the margin, the author of every line (blame).\n- **In the file tree and the terminal:** marks on changed files, completion of branch names.\n\n## Getting started\n\nOpen a folder with a repository and press `Ctrl+Shift+G`. All commands are in the palette: `Ctrl+Shift+P`, then type \"Git\".\n\n## Good to know\n\n- Git itself has to be on the computer: [git-scm.com](https://git-scm.com).\n- In a folder you do not trust, Git is not started: a repository can bring its own programs.\n",
       "apiVersion": 5,
+      "code": "ide",
       "kind": "feature",
       "screenshots": [
         {
@@ -63,6 +65,7 @@
       "version": "1.1.0",
       "readme": "# Markdown Preview\n\nShows a Markdown file as a page, next to the code or instead of it.\n\n## What it does\n\n- Three views: the code, both side by side, the page alone.\n- The page scrolls with the code; a double click on a paragraph goes to its line.\n- Links open: web pages in the browser, project files in a tab, headings on the page itself.\n- Export to HTML in the colors of your theme.\n\n## Getting started\n\nOpen a `.md` file and press `Ctrl+Shift+V`, or use the buttons above the editor.\n\n## Good to know\n\nThe Markdown language plugin is separate: it adds completion of links and checks broken ones.\n",
       "apiVersion": 4,
+      "code": "ide",
       "kind": "feature",
       "screenshots": [
         {
@@ -81,10 +84,11 @@
       "summary": "The project folder ↔ a server over SFTP or FTPS",
       "description": "The Server tab: the project folder ↔ a server over SFTP or FTPS. Only changed files travel, a preview comes before any transfer, deletions need a confirmation. Passwords live in Windows Credential Manager.",
       "icon": "M 5 4 L 19 4 A 1.5 1.5 0 0 1 20.5 5.5 L 20.5 9 A 1.5 1.5 0 0 1 19 10.5 L 5 10.5 A 1.5 1.5 0 0 1 3.5 9 L 3.5 5.5 A 1.5 1.5 0 0 1 5 4 Z M 5 13.5 L 19 13.5 A 1.5 1.5 0 0 1 20.5 15 L 20.5 18.5 A 1.5 1.5 0 0 1 19 20 L 5 20 A 1.5 1.5 0 0 1 3.5 18.5 L 3.5 15 A 1.5 1.5 0 0 1 5 13.5 Z M 7 7.25 L 7.01 7.25 M 7 16.75 L 7.01 16.75",
-      "changes": "With several Atoll windows open, server profiles and trusted servers saved in one window are no longer overwritten by another.",
-      "version": "1.4.0",
+      "changes": "FTPS: a folder the server refused to show was taken for an empty one, and Compare could offer to delete its files on your computer; now it is an error that names the folder. When the server runs out of ports in a long sync, the files wait instead of failing.",
+      "version": "1.4.1",
       "readme": "# Server Sync\n\nKeeps a project folder and a folder on a server the same, over SFTP or FTPS. Made for sites on ordinary hosting: edit here, send only what changed.\n\n## What it does\n\n- **Compares three states:** your files, the files on the server and what they were after the last sync. So it knows who changed what.\n- **Shows a plan first:** what goes up, what comes down, what is in conflict. Nothing changes before you press Run.\n- **Deletes only with your permission,** a separate check box.\n- **Conflicts:** look at both versions side by side and choose.\n- **Upload on save,** if you turn it on and the file on the server has not changed.\n- **Exclusions** as in `.gitignore`, with a ready set for WordPress: uploads, cache, backups.\n\n## Getting started\n\n1. Open the Server panel and add a server: the address, the user, a password, an SSH key or ssh-agent.\n2. At the first connection compare the fingerprint with the one your hosting shows.\n3. Choose the folder on the server and compare.\n\n## Good to know\n\n- Plain FTP without encryption is not supported: the password would travel in the open.\n- Passwords are kept in Windows Credential Manager, encrypted for your Windows account.\n- Have a backup of the site before the first sync.\n",
       "apiVersion": 8,
+      "code": "ide",
       "kind": "feature",
       "screenshots": [
         {
@@ -93,9 +97,9 @@
           "caption": "The plan of a sync: nothing changes before Run"
         }
       ],
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v12/sftp-1.4.0.zip",
-      "sha256": "719c064cdab00bd3f84b1c9c8fba4c756b7fa06edcfc324eecce7c0b8369ebde",
-      "size": 3175106
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v13/sftp-1.4.1.zip",
+      "sha256": "956531055d313eb8e1f80be1c4a1d45a9acb32e93207e7b4a06cf66a13679611",
+      "size": 3178747
     },
     {
       "id": "wordpress",
@@ -103,9 +107,11 @@
       "summary": "Hints, hooks, coding standards and WP-CLI",
       "description": "For sites, themes and plugins on WordPress (needs the PHP plugin): hints for WordPress functions, classes and hooks, snippets, a check against the WordPress Coding Standards (PHP_CodeSniffer) with fixes, WP-CLI commands and the Hooks tab with every action and filter of the folder. Turns itself on only in a WordPress folder.",
       "icon": "WP",
-      "version": "1.0.0",
+      "changes": "Enter in the Hooks tab opens the chosen place.",
+      "version": "1.0.1",
       "readme": "# WordPress\n\nFor those who write themes, plugins and whole sites on WordPress.\n\n## What it does\n\n- **Hints** for WordPress functions, classes and hooks.\n- **Snippets** that start with `wp-`: a plugin and theme header, a post type, a shortcode, a REST route, AJAX, a nonce and more.\n- **Coding standards:** files are checked on open and save (PHP_CodeSniffer with WordPress Coding Standards), many problems are fixed by one command.\n- **The Hooks panel:** every action and filter of the folder, a click opens the place.\n- **WP-CLI** from the palette: caches, permalinks, lists of plugins and themes, updates, any command of your own.\n\n## Getting started\n\nOpen a site, its `wp-content`, a theme or a plugin: the plugin finds out by itself that it is WordPress. In other folders it does nothing.\n\n## What is downloaded\n\nPHP_CodeSniffer with the standards (2.3 MB) and WP-CLI (5.6 MB), each when first needed and after you agree. They need PHP: the PHP plugin can install it.\n\n## Good to know\n\n- The PHP plugin has to be on: it brings the language itself.\n- Checks and WP-CLI run code of the folder, so only in one you trust.\n- Commands that change the site ask first. Make a backup before updates.\n",
       "apiVersion": 6,
+      "code": "ide",
       "kind": "feature",
       "screenshots": [
         {
@@ -124,9 +130,9 @@
           "caption": "The hooks of the folder"
         }
       ],
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/wordpress-1.0.0.zip",
-      "sha256": "74299778abeefb5e24cd02ff3fe12de7b2c090b580e65b960c06f52ac3afa4c3",
-      "size": 40778,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v13/wordpress-1.0.1.zip",
+      "sha256": "1ed7d89940139a4a3ef3cd26be2e79d33fd0670910e52f09f604dfffb413baec",
+      "size": 41811,
       "tools": [
         {
           "id": "phpcs-wordpress",
@@ -156,6 +162,7 @@
       "version": "1.1.0",
       "readme": "# Xray\n\nA proxy for the IDE through [Xray-core](https://github.com/XTLS/Xray-core): when plugins, language servers or agents cannot be reached directly.\n\n## What it does\n\n- Takes a subscription address, `vless`, `vmess`, `trojan` and `ss` links, or a client config of Xray.\n- Sends through the server the IDE's downloads and what the IDE starts: terminals, git over https, npm, agents.\n- Shows the country sites see you in, and how fast the server answers.\n- Can connect when the IDE starts.\n\n## Getting started\n\n1. Open the Xray panel and add what your provider gave you.\n2. Agree to the download of Xray-core (about 16 MB).\n3. Choose a server and connect. Open new terminals: the old ones keep the old connection.\n\n## Good to know\n\n- The rest of the computer is not touched, no system setting is changed.\n- If the connection breaks, nothing silently goes around the proxy: the IDE asks what to do.\n- Links are kept encrypted, the key is in Windows Credential Manager.\n- Not through the proxy: SSH and SFTP, the web commands of Windows PowerShell 5.1.\n",
       "apiVersion": 8,
+      "code": "ide",
       "kind": "feature",
       "screenshots": [
         {
@@ -774,10 +781,10 @@
       "summary": "The IDE and its plugins in Russian",
       "description": "The IDE and its built-in plugins in Russian. Choose the language in Settings → Appearance.",
       "icon": "RU",
-      "changes": "Texts of Atoll 0.10: several windows, the project menu, .editorconfig.",
-      "version": "1.10.0",
+      "changes": "Texts of Atoll 0.11: files in the tree, the menu in the code, parts of the window from the keyboard.",
+      "version": "1.11.0",
       "readme": "# Russian Language Pack\n\nThe IDE and its plugins in Russian.\n\n## Getting started\n\nSettings → Appearance → Language → Русский, then restart. On a Russian Windows it is chosen by itself.\n\n## Good to know\n\n- Texts that are not translated yet are shown in English.\n- A mistake in the translation? Tell us in [Issues](https://github.com/atoll-ide/atoll/issues).\n- To make a pack for another language, see [docs/extensions.md](https://github.com/atoll-ide/atoll/blob/main/docs/extensions.md).\n",
-      "apiVersion": 8,
+      "apiVersion": 9,
       "kind": "locale",
       "screenshots": [
         {
@@ -786,9 +793,9 @@
           "caption": "The IDE in Russian"
         }
       ],
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v12/locale-ru-1.10.0.zip",
-      "sha256": "3af25b4e6cd53b56a0aaa2377f3f84301040d4edb9b9c40432ad0985947ef5d2",
-      "size": 77606
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v13/locale-ru-1.11.0.zip",
+      "sha256": "75a184940eb92a0569f5721c0d1c60ccb4536e293c147795a48e5ba580a98b4d",
+      "size": 79094
     }
   ],
   "bundles": [
