@@ -1,8 +1,47 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/atoll-ide/atoll/main/docs/atoll-icon.png" width="96" alt="Atoll icon">
+
 # Atoll IDE plugin catalog
+
+</div>
 
 This is where [Atoll IDE](https://github.com/atoll-ide/atoll) gets its plugins: languages, server sync, AI agents and more.
 They are installed from the IDE itself: **Settings → Plugins**. Nothing is downloaded silently: before installing, the IDE
 shows what will be downloaded and how much.
+
+<table>
+  <tr>
+    <td width="50%"><img src="screenshots/sftp/plan.webp" alt="Server Sync: the plan of a sync"></td>
+    <td width="50%"><img src="screenshots/lang-typescript/completion.webp" alt="TypeScript: completion of properties"></td>
+  </tr>
+  <tr>
+    <td align="center">Server Sync: the plan before anything changes</td>
+    <td align="center">TypeScript: completion</td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="screenshots/wordpress/hooks.webp" alt="WordPress: the hooks of the folder"></td>
+    <td width="50%"><img src="screenshots/lang-python/hint.webp" alt="Python: a hint and a wrong type underlined"></td>
+  </tr>
+  <tr>
+    <td align="center">WordPress: the hooks of the folder</td>
+    <td align="center">Python: hints and type errors</td>
+  </tr>
+</table>
+
+## Plugins
+
+| Plugin | What it does |
+|---|---|
+| **Git** | Changes, staging, commits, branches, history with a graph, conflicts. Comes with the IDE |
+| **Markdown Preview** | The page next to the code, export to HTML. Comes with the IDE |
+| **Server Sync** | A project folder and a folder on a server, over SFTP or FTPS: only what changed, with a plan first |
+| **AI Agents** | Codex in a chat, other agents of the ACP registry, Claude Code in a terminal tab |
+| **WordPress** | Hints for functions and hooks, the WordPress Coding Standards, WP-CLI, the hooks of the folder |
+| **Xray** | A proxy for the IDE only: subscriptions, vless, vmess, trojan and ss links |
+| **Russian Language Pack** | The interface in Russian |
+
+**Languages:** C/C++, C#, CSS, SCSS, Less, Shaders: HLSL, GLSL, WGSL, HTML, JSON, Markdown, PHP, PowerShell, Python, TOML, TypeScript and JavaScript, XML, YAML.
 
 The source code of the plugins lives in the IDE repository: [atoll-ide/atoll](https://github.com/atoll-ide/atoll), folder `plugins/`.
 
