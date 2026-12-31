@@ -37,6 +37,7 @@ shows what will be downloaded and how much.
 | **Markdown Preview** | The page next to the code, export to HTML. Comes with the IDE |
 | **Server Sync** | A project folder and a folder on a server, over SFTP or FTPS: only what changed, with a plan first |
 | **AI Agents** | Codex in a chat, other agents of the ACP registry, Claude Code in a terminal tab |
+| **ESLint, Prettier, Biome, Emmet** | The linter and formatter of the project, Emmet abbreviations |
 | **WordPress** | Hints for functions and hooks, the WordPress Coding Standards, WP-CLI, the hooks of the folder |
 | **Xray** | A proxy for the IDE only: subscriptions, vless, vmess, trojan and ss links |
 | **Russian Language Pack** | The interface in Russian |

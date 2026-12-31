@@ -265,7 +265,8 @@
       "summary": "Roslyn: hints, completion, errors; debugging",
       "description": "Hover hints, parameters, go to definition, completion and error checking — Roslyn, Microsoft's C# language server (MIT; a .NET tool, installed into the plugin folder on the first .cs file, with your consent; needs .NET SDK 10+). Finds projects (.sln, .slnx, .csproj) by itself. Telemetry is off. Debugging — netcoredbg (Samsung, MIT; installed with your consent when you first press F5): builds the project with dotnet build first. Snippets and typing rules. Highlighting — grammars from VS Code.",
       "icon": "C#",
-      "version": "1.5.0",
+      "changes": "Hints inside the lines: names of parameters and, if turned on, types (needs Atoll 0.12).",
+      "version": "1.6.0",
       "readme": "# C#\n\nC# with Roslyn, Microsoft's own language server.\n\n## What it does\n\n- **Hints:** completion, parameters, documentation on hover, errors as you type.\n- **Navigation:** go to definition, references, symbols.\n- **Projects** (`.sln`, `.slnx`, `.csproj`) are found by themselves.\n- **Run and debug:** `F5` builds the project and stops at breakpoints, `Ctrl+F5` runs it. A single `.cs` file runs too.\n- **Snippets:** `cw`, `prop`, `class`, `foreach`, `for`, `try`.\n\n## Getting started\n\nYou need the .NET SDK 10 or newer. If it is not there, Settings → Tools installs it into the IDE's folder. Then open a `.cs` file and agree to install the server.\n\n## What is downloaded\n\n- The Roslyn language server, a .NET tool.\n- The .NET SDK, about 290 MB, only if you ask for it.\n- The debugger netcoredbg, 3.4 MB, on the first `F5` (x64 only).\n\n## Good to know\n\n- The server's telemetry is off.\n- There are no visual designers for WinForms and WPF.\n",
       "apiVersion": 1,
       "kind": "language",
@@ -276,9 +277,9 @@
           "caption": "A hint with the type of a variable"
         }
       ],
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-csharp-1.5.0.zip",
-      "sha256": "d516674669786afce8f0e919122686fa2b473055bef218f9d885d721ed1c884b",
-      "size": 16513,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v14/lang-csharp-1.6.0.zip",
+      "sha256": "0ee615969a4ae3021e6f5683ebe97d2b140ce77b2a613aff432929afcecdf604",
+      "size": 17579,
       "extensions": [
         ".cs",
         ".csx"
@@ -630,7 +631,8 @@
       "summary": "Completion and errors; Node.js and browser debugging",
       "description": "Highlighting (grammars from VS Code), typing rules (comments, JSDoc, bracket pairs), snippets and the typescript-language-server: completion and error checking. The server is installed with npm on the first file, with your consent. Debugging of Node.js programs and of pages in Chrome or Edge — js-debug, the JavaScript debugger of VS Code (MIT, installed with your consent when you first press F5; runs on the IDE's Node.js).",
       "icon": "TS",
-      "version": "1.4.0",
+      "changes": "Hints inside the lines: names of parameters and, if turned on, types (needs Atoll 0.12).",
+      "version": "1.5.0",
       "readme": "# TypeScript and JavaScript\n\nJavaScript, TypeScript and React, with debugging in Node.js and in the browser.\n\n## What it does\n\n- **Hints:** completion, parameters, types on hover, errors as you type.\n- **Navigation and changes:** go to definition, references, rename, quick fixes and refactorings.\n- **Node.js:** `Ctrl+F5` runs the file, `F5` debugs it.\n- **Browser:** `F5` on an `.html` file opens it in Chrome or Edge and stops at breakpoints in the scripts.\n- **Snippets:** `log`, `fn`, `af`, `imp`, `forof`, `interface` and others.\n\n## Getting started\n\nOpen a `.js` or `.ts` file and agree to install the server. Node.js comes with it, into the IDE's folder; new terminals of the IDE get `node` and `npm` too.\n\n## What is downloaded\n\n- typescript-language-server and TypeScript, npm packages.\n- The debugger js-debug: 1.2 MB, on the first `F5`.\n\n## Good to know\n\n- A React or Vite app is debugged by its address: add a Chrome configuration with it to `.ide/launch.json` and put breakpoints in `.jsx` and `.tsx`.\n- The browser gets a profile of its own, yours is not touched.\n",
       "apiVersion": 1,
       "kind": "language",
@@ -646,9 +648,9 @@
           "caption": "A hint with the type and the comment"
         }
       ],
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v10/lang-typescript-1.4.0.zip",
-      "sha256": "d0f7cea9b1c8e3b938b7dcb1827f70f01b83c32a5a5fa4c2908a3284d1906956",
-      "size": 85852,
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v14/lang-typescript-1.5.0.zip",
+      "sha256": "5f7dcda89fdc857fffd4549aa684adc2e6a56a8c823a4de21c6ddb515fda4832",
+      "size": 86879,
       "extensions": [
         ".ts",
         ".cts",
@@ -781,10 +783,10 @@
       "summary": "The IDE and its plugins in Russian",
       "description": "The IDE and its built-in plugins in Russian. Choose the language in Settings → Appearance.",
       "icon": "RU",
-      "changes": "Texts of Atoll 0.11: files in the tree, the menu in the code, parts of the window from the keyboard.",
-      "version": "1.11.0",
+      "changes": "Texts of Atoll 0.12: linters and formatters, scripts from package.json, colors and hints from the language server.",
+      "version": "1.12.0",
       "readme": "# Russian Language Pack\n\nThe IDE and its plugins in Russian.\n\n## Getting started\n\nSettings → Appearance → Language → Русский, then restart. On a Russian Windows it is chosen by itself.\n\n## Good to know\n\n- Texts that are not translated yet are shown in English.\n- A mistake in the translation? Tell us in [Issues](https://github.com/atoll-ide/atoll/issues).\n- To make a pack for another language, see [docs/extensions.md](https://github.com/atoll-ide/atoll/blob/main/docs/extensions.md).\n",
-      "apiVersion": 9,
+      "apiVersion": 10,
       "kind": "locale",
       "screenshots": [
         {
@@ -793,21 +795,36 @@
           "caption": "The IDE in Russian"
         }
       ],
-      "url": "https://github.com/atoll-ide/plugins/releases/download/v13/locale-ru-1.11.0.zip",
-      "sha256": "75a184940eb92a0569f5721c0d1c60ccb4536e293c147795a48e5ba580a98b4d",
-      "size": 79094
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v14/locale-ru-1.12.0.zip",
+      "sha256": "40f2b0f6923e2728322a0239b317d74ee801eadf02d86a2d4a8d271576ee0cd9",
+      "size": 81501
+    },
+    {
+      "id": "web-tools",
+      "name": "ESLint, Prettier, Biome, Emmet",
+      "summary": "The project's linter and formatter, abbreviations",
+      "description": "Problems and fixes of ESLint and Biome, formatting with Prettier or Biome by the project's own rules, Emmet abbreviations in HTML, CSS and JSX. ESLint, Prettier and Biome start only in projects that use them and take the project's own version. The servers are installed with npm, with your consent.",
+      "icon": "ES",
+      "version": "1.0.0",
+      "readme": "# ESLint, Prettier, Biome, Emmet\n\nThe tools of web projects, with the rules of the project you have open.\n\n## What it does\n\n- **ESLint and Biome:** problems as you type, quick fixes on `Ctrl+.`, \"Fix All Linter Problems in the File\" in the command palette.\n- **Prettier and Biome:** `Shift+Alt+F` formats by the project's config. In a project with both, Biome does.\n- **Emmet:** type `ul>li*3` in HTML, or `m10` in CSS, and press `Enter`. In `.jsx` and `.tsx` it works between tags.\n\n## Getting started\n\nOpen a file of the project. A tool is offered when the project has its config or names it in `package.json`; Emmet is offered for any HTML, CSS or JSX file.\n\nESLint and Prettier run code of the project, so nothing starts until you trust the folder.\n\n## What is downloaded\n\nnpm packages, into the IDE's folder: the server of ESLint, Biome, Prettier, the server of Emmet. Only those you agree to.\n\n## Good to know\n\n- **The project's own version is used**, so the result is the same as in the terminal and in CI. Prettier and Biome also work without a copy in the project; ESLint needs `npm install`.\n- Fixing and formatting on save are off. Turn them on in the command palette: \"Fix Linter Problems on Save\" and \"Format on Save\".\n- Line breaks of a file stay as they are, whatever `endOfLine` says.\n",
+      "apiVersion": 10,
+      "kind": "feature",
+      "url": "https://github.com/atoll-ide/plugins/releases/download/v14/web-tools-1.0.0.zip",
+      "sha256": "9ac2354749e1eecb8b91d1951dc408055f12dfc437fa048a787d9cff7d13e865",
+      "size": 22028
     }
   ],
   "bundles": [
     {
       "id": "web",
       "name": "Web",
-      "description": "Sites and web applications: HTML, CSS/SCSS, JavaScript and TypeScript, JSON.",
+      "description": "Sites and web applications: HTML, CSS/SCSS, JavaScript and TypeScript, JSON; ESLint, Prettier, Biome and Emmet.",
       "plugins": [
         "lang-html",
         "lang-css",
         "lang-typescript",
-        "lang-json"
+        "lang-json",
+        "web-tools"
       ]
     },
     {
@@ -821,6 +838,7 @@
         "lang-css",
         "lang-typescript",
         "lang-json",
+        "web-tools",
         "sftp"
       ],
       "tools": [
